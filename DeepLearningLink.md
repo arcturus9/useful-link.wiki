@@ -1,14 +1,9 @@
-Welcome to the useful-link wiki!
 [CS231n](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PLC1qU-LWwrF64f4QKQT-Vg5Wr4qEE1Zxk)
 
-mathmatical Monk
-https://www.youtube.com/watch?v=UrefKMSEuAI&list=PLE125425EC837021F
+[mathmatical Monk](https://www.youtube.com/watch?v=UrefKMSEuAI&list=PLE125425EC837021F)
 
-Bay Area DeepLearning
-https://www.youtube.com/results?search_query=bay+area+deep+learning
+[Bay Area DeepLearning](https://www.youtube.com/results?search_query=bay+area+deep+learning)
 
-Paper Search
-http://www.arxiv-sanity.com/top
+[Paper Search](http://www.arxiv-sanity.com/top)
 
-Reddit
-https://www.reddit.com/r/MachineLearning/top/?sort=top&t=month
+[Reddit](https://www.reddit.com/r/MachineLearning/top/?sort=top&t=month)
