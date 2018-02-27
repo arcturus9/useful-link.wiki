@@ -18,3 +18,7 @@ https://www.youtube.com/watch?v=GlLafRXJmGA&list=PL4uut9QecF3DLAacEoTctzeqTyvgzq
 
 * 비교적 간단한 설명 알람
 https://www.youtube.com/watch?v=yrpimdBRk5Q
+
+* Project 복사
+http://knoow.tistory.com/92
+http://storiesoflife.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0
