@@ -1,5 +1,5 @@
-* Jaejun Yoo's Playground
+* Jaejun Yoo's Playground  
 http://jaejunyoo.blogspot.com/2017/05/auto-encoding-variational-bayes-vae-3.html
 
-* 다크프로그래머
+* 다크프로그래머  
 http://darkpgmr.tistory.com/category/%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5
