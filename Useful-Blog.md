@@ -3,3 +3,6 @@ http://jaejunyoo.blogspot.com/2017/05/auto-encoding-variational-bayes-vae-3.html
 
 * 다크프로그래머  
 http://darkpgmr.tistory.com/category/%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5
+
+* SanghyukChun's Blog (ML 개념설명 Great!)  
+http://sanghyukchun.github.io/58/
