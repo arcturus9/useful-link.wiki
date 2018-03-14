@@ -8,4 +8,5 @@ http://darkpgmr.tistory.com/category/%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5
 http://sanghyukchun.github.io/58/
 
 * colah's blog (ML Visualization!)  
-http://colah.github.io/posts/2015-09-Visual-Information/
+http://colah.github.io/posts/2015-09-Visual-Information/  
+http://colah.github.io/
