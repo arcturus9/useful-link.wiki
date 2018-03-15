@@ -11,6 +11,6 @@ http://sanghyukchun.github.io/58/
 http://colah.github.io/posts/2015-09-Visual-Information/  
 http://colah.github.io/
 
-* ratsgo.github.io  (ML관련 한글 자료 방대함)
+* ratsgo.github.io  (ML관련 한글 자료 방대함)  
 https://ratsgo.github.io/blog/categories/
 
