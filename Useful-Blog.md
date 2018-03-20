@@ -1,3 +1,6 @@
+* Awesome - Most Cited Deep Learning Papers  
+https://github.com/terryum/awesome-deep-learning-papers
+
 * Jaejun Yoo's Playground  
 http://jaejunyoo.blogspot.com/2017/05/auto-encoding-variational-bayes-vae-3.html
 
