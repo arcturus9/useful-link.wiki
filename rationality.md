@@ -2,3 +2,5 @@
 https://www.reddit.com/r/rational/comments/2v7xpy/how_do_you_measure_rationality/  
   --> http://www.keithstanovich.com/Site/Research_on_Reasoning.html  
 https://ieet.org/index.php/IEET2/more/dvorsky20130705  
+https://www.cemfi.es/ftp/pdf/papers/Seminar/Measure_Rationality_Welfare.pdf  
+ --> https://www.youtube.com/watch?v=JjtbUCjofBM  
