@@ -4,3 +4,7 @@ https://arxiv.org/pdf/1803.09820v1.pdf
 https://arxiv.org/pdf/1803.10122v3.pdf
 * A high-bias, low-variance introduction to Machine Learning for physicists  
 https://arxiv.org/pdf/1803.08823v1.pdf
+
+* Information Theoretic Interpretation of Deep learning  
+https://arxiv.org/pdf/1803.07980v2.pdf
+
