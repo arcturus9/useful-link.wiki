@@ -6,5 +6,6 @@ https://arxiv.org/pdf/1803.10122v3.pdf
 https://arxiv.org/pdf/1803.08823v1.pdf
 
 * Information Theoretic Interpretation of Deep learning  
-https://arxiv.org/pdf/1803.07980v2.pdf
-
+https://arxiv.org/pdf/1803.07980v2.pdf  
+ --> from "On the information bottleneck theory of deep learning"  
+ https://openreview.net/pdf?id=ry_WPG-A-
