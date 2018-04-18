@@ -10,3 +10,6 @@ https://arxiv.org/pdf/1702.07800.pdf
 * Recent Trends in Deep Learning Based Natural Language Processing (2018 Feb)  
 https://arxiv.org/pdf/1708.02709.pdf
 
+* A high-bias, low-variance introduction to Machine Learning for physicists  
+https://arxiv.org/pdf/1803.08823v1.pdf
+
