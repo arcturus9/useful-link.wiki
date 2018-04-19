@@ -10,4 +10,9 @@ https://arxiv.org/pdf/1803.07980v2.pdf
  --> from "On the information bottleneck theory of deep learning"  
  https://openreview.net/pdf?id=ry_WPG-A-  
  --> from "Opening the black box of deep neural networks via information"  
-https://arxiv.org/pdf/1703.00810.pdf
+ https://arxiv.org/pdf/1703.00810.pdf  
+   --> Deep Learning and the Information Bottleneck Principle
+   https://arxiv.org/pdf/1503.02406.pdf
+     --> An exact mapping between the Variational Renormalization Group and Deep Learning  
+     https://arxiv.org/pdf/1410.3831.pdf
+  
