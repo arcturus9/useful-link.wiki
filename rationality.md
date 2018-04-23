@@ -8,3 +8,5 @@ https://www.cemfi.es/ftp/pdf/papers/Seminar/Measure_Rationality_Welfare.pdf
 * reason vs. rationality  
 https://www.quora.com/What-is-the-difference-between-rationality-and-reason-Do-rational-and-reasonable-have-different-meanings  
 
+* 비합리적에 대한 브런치글  
+https://brunch.co.kr/@peterpancomplex/51  
