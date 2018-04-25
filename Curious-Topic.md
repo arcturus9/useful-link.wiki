@@ -16,6 +16,7 @@ C(t) = F( C(t-1), N(t-1), g(t), h(t) )
 d(t)	다음세대에 중복될 확률    
 ==> C(t) = (2 - h(t) - d(t) ) * C(t-1)  
   
+http://personales.upv.es/sfelena/Nature%20Rev.%20Genetics%202.pdf  
 https://pdfs.semanticscholar.org/5455/90ff658af9a507f184be9c1240fb3a91350f.pdf  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1688919/pdf/9606132.pdf  
 
