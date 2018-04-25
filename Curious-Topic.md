@@ -19,3 +19,8 @@ d(t)	다음세대에 중복될 확률
 https://pdfs.semanticscholar.org/5455/90ff658af9a507f184be9c1240fb3a91350f.pdf  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1688919/pdf/9606132.pdf  
 
+
+* 페르미-디락 통계  
+https://m.blog.naver.com/PostView.nhn?blogId=pro_000&logNo=220845116542&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F  
+
+
