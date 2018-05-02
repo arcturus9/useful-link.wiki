@@ -27,3 +27,24 @@ https://s3.amazonaws.com/academia.edu.documents/41364307/Cognition_and_personali
 * Neural network of cognitive emotion regulation—an ALE meta-analysis and MACM analysis (2014)  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4801480/  
 
+* On Adaptation, Maximization, and Reinforcement Learning Among Cognitive Strategies (2003)
+https://www.researchgate.net/profile/Ido_Erev/publication/7505648_On_Adaptation_Maximization_and_Reinforcement_Learning_Among_Cognitive_Strategies/links/00b49524696d50e515000000.pdf
+
+
+** < cognition behavior information>
+
+* An integrated model of emotion processes and cognition in social information processing (2000)  
+https://pdfs.semanticscholar.org/4f4c/d8f9eaa516c1e358fa9b5448761526695a7a.pdf
+
+
+** < "information processing", "artificial intelligence" >
+
+* Human problem solving (1972, A Newell, HA Simon)  
+https://pdfs.semanticscholar.org/18ce/82b07ac84aaf30b502c93076cec2accbfcaa.pdf  
+Information-Processing Theory of Human Problem Solving  
+https://pdfs.semanticscholar.org/5a49/ebe3d98ba95f04ed4bbb27899241c0d9586f.pdf
+
+
+** < Cognition Information >
+* An Introduction of Cognition Information - IEEE Xplore  
+
