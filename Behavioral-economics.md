@@ -15,3 +15,12 @@ http://www.dtic.mil/get-tr-doc/pdf?AD=ADA168687
 * A behavioral model of rational choice (The quarterly journal of economics, 1955, HA Simon)  
 http://www.dtic.mil/get-tr-doc/pdf?AD=AD0604198  
 
+
+< decision context > 
+* Word-of-mouth processes within a services purchase decision context (2000, J of Service research, site 1638)  
+http://journals.sagepub.com/doi/pdf/10.1177/109467050032005  
+* Ambiguity aversion, comparative ignorance, and decision context  (2002, organization behavior and human decision)  
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.335.3955&rep=rep1&type=pdf  
+
+
+
