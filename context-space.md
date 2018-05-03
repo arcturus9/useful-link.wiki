@@ -9,3 +9,9 @@ http://eprints.qut.edu.au/47486/1/Accepted-CVIU-10-407R2_2.pdf
 https://www.mpib-berlin.mpg.de/volltexte/institut/dok/full/gg/ggr__im__/ggr__im__.html#Uncertainty
 
 
+* Social decision-making: insights from game theory and neuroscience(2007, Science, site 606)  
+https://web.stanford.edu/~knutson/bad/sanfey07.pdf  
+
+* The neural basis of economic decision-making in the ultimatum game (2003, site3168)  
+https://ais.ku.edu.tr/course/17400/Bargaining%20Game_Science.pdf  
+
