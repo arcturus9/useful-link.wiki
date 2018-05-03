@@ -1,0 +1,6 @@
+* Behavioral economics: Past, present, future (2011, site 1315)  
+https://authors.library.caltech.edu/22029/1/ribe239%5B1%5D.pdf
+
+* Maps of Bounded Rationality: Psychology for Behavioral Economics (2003, D Kahneman, site 4135)  
+http://www.cs.unibo.it/~ruffino/Letture%20TDPC/Kahneman.%20am.ec.rev.,%205,%202003.pdf  
+
