@@ -31,5 +31,6 @@ https://s3.amazonaws.com/academia.edu.documents/37929422/Behavioral_Economics_1.
 * Heuristic decision making (2011, Annual review of psycholgy, site 1709)  
 http://pubman.mpdl.mpg.de/pubman/item/escidoc:2099042/component/escidoc:2099041/GG_Heuristic_2011.pdf  
 
-
+* A framework for studying the neurobiology of value-based decision making (2008, Nature review neuroscience, site 1347)  
+http://europepmc.org/articles/pmc4332708  
 
