@@ -5,7 +5,7 @@ http://eprints.qut.edu.au/50027/1/Context.pdf
 *  A suspicious behaviour detection using a context space model for smart surveillance systems(2012, Computer Vision and Image, site 42)    
 http://eprints.qut.edu.au/47486/1/Accepted-CVIU-10-407R2_2.pdf  
 
-* Rationality: why social context matters(1996, G Gigernzer, site 144)  
+* Rationality: why social context matters(1996, G Gigerenzer, site 144)  
 https://www.mpib-berlin.mpg.de/volltexte/institut/dok/full/gg/ggr__im__/ggr__im__.html#Uncertainty
 
 
