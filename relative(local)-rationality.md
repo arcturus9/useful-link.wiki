@@ -1,0 +1,30 @@
+  < Local rationality >   
+
+* complexity and local rationality (blog)  
+http://www.theradgroup.com/blog/complexity-local-rationality  
+
+* Local rationality, ideal rationality and emotion - SAGE Journals (1985)  
+http://journals.sagepub.com/doi/pdf/10.1177/053901885024002007  
+
+
+  < Relative rationality >   
+
+* Kant, Kuhn, and the rationality of science (2002, Philosophy of Science, site 125)  
+http://www.naturalthinker.net/trl/texts/Science/M.Friedman%20-%20Kant,%20Kuhn,%20and%20the%20Rationality%20of%20Science.pdf
+* Toward a relativity theory of rationality (2009, Social, Cognition, site 30)  
+https://s3.amazonaws.com/academia.edu.documents/34026829/Kruglanski__A._W.___Orehek__E._2009._Toward_a_relativity_theory_of_rationality.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1525310719&Signature=SxJxyOjSLaqSJ%2F7jL1OEBx6kv8A%3D&response-content-disposition=inline%3B%20filename%3DKruglanski_A._W._and_Orehek_E._2009_._To.pdf
+
+
+< Rational Choice Theory >
+* Rational Choice Theory (2000, Understanding Contemporary Society, site 640)  
+https://msap-unlam.ac.id/download/bahan__bacaan/Rational%20choice%20theory.pdf  
+* Rational Choice Theory (Nueva York: Sage, 1992 - lindenberg.academiaworks.com, site 619)  
+http://lindenberg.academiaworks.com/articles/1992_lindenberg_method_of_decreasing_abstraction.pdf  
+* Rational Choice Theory  (2009,  The Sage Encyclopedia of Political Theory, site 27)
+http://www.gvptsites.umd.edu/oppenheimer/research/rct.pdf
+
+< Relativity Theory (Einstein) >  
+* The Special and the General Theory, by Albert Einstein (1920)  
+http://www.gutenberg.lib.md.us/3/6/1/1/36114/36114-pdf.pdf  
+* The foundation of the generalised theory of relativity (1916)  
+https://upload.wikimedia.org/wikisource/en/5/55/On_a_Heuristic_Point_of_View_about_the_Creation_and_Conversion_of_Light_(1).pdf#page=23  
