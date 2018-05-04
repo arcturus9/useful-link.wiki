@@ -14,10 +14,10 @@ http://www.dtic.mil/get-tr-doc/pdf?AD=ADA492127
 "Local Rationality
 Human (and real machine) problem-solvers possess finite capabilities. They cannot anticipate and consider all the possible alternatives and information that may be relevant in complex problems. Simon codified this concept in his principle of bounded rationality:  
 The capacity of the human mind for formulating and solving complex problems is very small compared with the size of the problems whose solution is required for objectively rational behavior in the real world—or even for a reasonable approximation to such objective rationality (Simon, 1957, p. 198)."  
-"People's behavior is consistent with Newell's principle of rationality—that is, they use knowledge to pursue their goals (Newell, 1982). "
+"People's behavior is consistent with Newell's principle of rationality—that is, they use knowledge to pursue their goals (Newell, 1982). "  
 --->  
 * The sciences of the artificial (1969, HA Simon, site 24396)★★★  
-https://monoskop.org/images/9/9c/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf
+https://monoskop.org/images/9/9c/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf  
 --->  
 * The knowledge level (1982, A Newell, Artificial intelligence, site 3187)★★★  
 http://repository.cmu.edu/cgi/viewcontent.cgi?article=2616&context=compsci  
