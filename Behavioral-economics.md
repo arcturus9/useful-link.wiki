@@ -1,3 +1,23 @@
+<< General Summary >>  
+* Behavioral economics — an overview (Great Blog!)  
+http://www.blicklog.com/2012/05/01/behavioral-economics-an-overview/  
+https://en.wikipedia.org/wiki/Behavioral_economics  
+
+* BEHAVIORAL ECONOMICS FOR DUMMIES CHEAT SHEET( simple blog)    
+http://www.dummies.com/personal-finance/investing/technical-analysis/behavioral-economics-for-dummies-cheat-sheet/  
+
+* Concise summary Introduction to Behavioral Economics: Chapter 1 - 5 & 8  
+https://www.studocu.com/en/document/erasmus-universiteit-rotterdam/introduction-to-behavioural-economics/summaries/concise-summary-introduction-to-behavioral-economics-chapter-1-5-8/108233/view  
+
+* Richard H. Thaler: Integrating Economics with Psychology (2017)  
+https://www.nobelprize.org/nobel_prizes/economic-sciences/laureates/2017/advanced-economicsciences2017.pdf
+
+
+
+
+<< Papers >>  
+
+
 < Behavioral Economics >  
 
 * Behavioral economics: Past, present, future (2011, site 1315)  
