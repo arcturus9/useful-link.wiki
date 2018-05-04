@@ -1,9 +1,10 @@
 < Local Rationality Principle >  
-- Local Rationality로 검색한 결과 Safety관련 Human error관련 논문이 나왔고, 여러 논문에서 Woods(1994)을 인용하며 "Local Rationality Principle"를 이야기 하였다.   
-- Woods(1994)에서는 Simon과 Newell을 언급하며 Local Rationality 개념을 이야기 하였다.  
-- [David Woods,  Professor of Systems Engineering Ohio State University, 28513회 인용]  
+Local Rationality로 검색한 결과 Safety관련 Human error관련 논문이 나왔고, 여러 논문에서 Woods(1994)을 인용하며 "Local Rationality Principle"를 이야기 하였다.   
+Woods(1994)에서는 Simon과 Newell을 언급하며 Local Rationality 개념을 이야기 하였다.  
+[David Woods,  Professor of Systems Engineering Ohio State University, 28513회 인용]  
 
-- About Human error in Accident.. (Safety related..)  
+
+About Human error in Accident.. (Safety related..)  
 
 * Systems Thinking for Safety/Principle 2. Local Rationality  (Blog)  
 https://www.skybrary.aero/index.php/Toolkit:Systems_Thinking_for_Safety/Principle_2._Local_Rationality  
