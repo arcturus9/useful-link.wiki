@@ -3,3 +3,7 @@ https://www.researchgate.net/profile/Peter_Ingwersen/publication/233487009_Cogni
 
 * Cognitive space and information space(2001, J of Asso. for Info. Sci., site 82)  
 https://pdfs.semanticscholar.org/cf5c/1e090355cf4acb8aa87fc0127721653abfdd.pdf  
+
+* Correspondence of the brain's functional architecture during activation and rest (2009, NAS, site 2636)    
+http://www.pnas.org/content/106/31/13040.long  
+
