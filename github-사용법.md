@@ -49,10 +49,12 @@ git merge : 추후 합치기
 <Open a pull request>   
 - "I create function"  
 - (by mark up language)   
+  
 **BOLD** 
 '''python  
 print "foo"  
 '''  
+  
 -1  
 -2  
 # 111  
