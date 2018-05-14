@@ -7,9 +7,9 @@ http://ourcstory.tistory.com/112
 
 
 * git clone  : [remote repository] <--> [local repository]  
-> git clone git@github.com:xxxxid/NameRepo.git NameLocalFolder  
-> cd NameLocalFolder
-> git log  
+>> git clone git@github.com:xxxxid/NameRepo.git NameLocalFolder  
+>> cd NameLocalFolder
+>> git log  
 
 * Branch  
 git brunch : 각자작업  
