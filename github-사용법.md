@@ -46,18 +46,18 @@ git merge : 추후 합치기
 >> git push origin function  
 : function branch sync completed!  
 ==> 완성 했으면 보고서 올리고, master에 반영해달라고 요청 : [pull request] --> 일종의 보고서로 보면됨  
-<Open a pull request>  
-- "I create function"
-- (by mark up language) 
+<Open a pull request>   
+- "I create function"  
+- (by mark up language)   
 **BOLD** 
-'''python
-print "foo"
-'''
--1
--2
-# 111
-## 222
-### 333
+'''python  
+print "foo"  
+'''  
+-1  
+-2  
+# 111  
+## 222  
+### 333  
 
 merge는 누구나 누를 수 있지만, reviewer가 확인 끝나고 함 (by 책임자)    
 --> merge를 누르면 master 업데이트 완료!! 
