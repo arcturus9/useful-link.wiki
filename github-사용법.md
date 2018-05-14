@@ -51,12 +51,15 @@ git merge : 추후 합치기
 - (by mark up language)   
   
 **BOLD** 
+
 '''python  
 print "foo"  
 '''  
   
 -1  
+
 -2  
+
 # 111  
 ## 222  
 ### 333  
