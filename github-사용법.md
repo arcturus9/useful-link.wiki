@@ -84,6 +84,26 @@ merge는 누구나 누를 수 있지만, reviewer가 확인 끝나고 함 (by �
 >> git add test.py  
 >> git commit -m "msg is A"   
 >> git push origin A  
+>> git log
+>> git checkout master
+
+>> git branch B  
+>> git checkout B  
+>> git log  
+>> git status  
+
+>> git add test.py  
+>> git commit -m "msg is B"
+>> git push origin B  
+>> git status  
+>> git log  
+
+==> conplict가 발생하면, 겹치는 부분을 해결해야 한다.
+ex "msg is C"
+
+>> git log
+>> git fetch -all  
+>> git reset --hard origin/master
 
 
 
