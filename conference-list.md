@@ -7,6 +7,11 @@ ICLR 10/27 (4/30)  : citaion 4 rank
 CVPR 11/15 (6/18)    : citaion 1 rank  
   
 
+
+* Top100 conference in all topic (from Microsoft site)     
+https://academic.microsoft.com/#/conferences/0/
+
+
 * What are the best conferences and journals about machine learning? (Quara)  
 https://www.quora.com/What-are-the-best-conferences-and-journals-about-machine-learning
 
@@ -27,15 +32,3 @@ ACML
 other
 CVPR, ICCV, ECCV, SIGIR, CIKM, WSDM, ACL, EMNLP, SDM, ICDM, WWW,   
 AAAI, IJCAI
-
-
-* Top100 conference in all topic   
-https://academic.microsoft.com/#/conferences/0/
-
-
-ICML 1/9 (7/11)
-IJCAI 1/31 (7/13)
-NIPS 5/18 (12/8)
-
-AAAI 9/9 (2/2) 
-ICLR 10/27 (4/30)
