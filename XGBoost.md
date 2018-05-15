@@ -13,7 +13,7 @@ https://www.kaggle.com/datacanary/xgboost-example-python
 https://www.kaggle.com/aharless/xgboost-lightgbm-and-ols/code  
 https://www.kaggle.com/aharless/xgboost-lightgbm-and-ols-and-nn/code  
 
-* Xgboost 공식 설명 홈피  
+* Xgboost 설명 홈피(readthedocs)    
 http://xgboost.readthedocs.io/en/latest/how_to/param_tuning.html   
 
 
