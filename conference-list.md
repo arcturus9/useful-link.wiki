@@ -1,9 +1,9 @@
-* ICML 1/9 (7/11)    : citaion 5 rank  
+ICML 1/9 (7/11)    : citaion 5 rank  
 ICCV 3/10 (10/24)    : citaion 3 rank  
-* NIPS 5/18 (12/8)   : citaion 2 rank   
+NIPS 5/18 (12/8)   : citaion 2 rank   
 
-* AAAI 9/9 (2/2)     : citaion 15 rank  
-* ICLR 10/27 (4/30)  : citaion 4 rank  
+AAAI 9/9 (2/2)     : citaion 15 rank  
+ICLR 10/27 (4/30)  : citaion 4 rank  
 CVPR 11/15 (6/18)    : citaion 1 rank  
 ------------------------------
 IJCAI 1/31 (7/13)
