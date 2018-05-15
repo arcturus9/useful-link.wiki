@@ -5,3 +5,7 @@ https://weberna.github.io/jekyll/update/2017/11/08/Information-Bottleneck-Part1.
 
 * ICLR 2018 Review  
 https://openreview.net/forum?id=ry_WPG-A-  
+
+* GitHub for IB theory (nice module in coding style)   
+https://github.com/ravidziv/IDNNs  
+
