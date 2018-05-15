@@ -6,9 +6,6 @@ AAAI 9/9 (2/2)     : citaion 15 rank
 ICLR 10/27 (4/30)  : citaion 4 rank  
 CVPR 11/15 (6/18)    : citaion 1 rank  
   
-IJCAI 1/31 (7/13)
-
-
 
 * What are the best conferences and journals about machine learning? (Quara)  
 https://www.quora.com/What-are-the-best-conferences-and-journals-about-machine-learning
