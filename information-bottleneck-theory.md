@@ -9,3 +9,6 @@ https://openreview.net/forum?id=ry_WPG-A-
 * GitHub for IB theory (nice module in coding style)   
 https://github.com/ravidziv/IDNNs  
 
+* (By Naftali Tishby : YouTube) Information Theory of Deep Learning.   
+https://www.youtube.com/watch?v=bLqJHjXihK8  
+
