@@ -1,3 +1,20 @@
+<< Book >>  
+* The Behavioral Economics Guide 2017 (nudge Author's)   
+http://eprints.lse.ac.uk/84059/1/The%20behavioral%20economics%20guide%202017.pdf  
+* An Introduction to Behavioral Economics by Nick Wilkinson and Mathias Klaes (only parts..)  
+https://www.macmillanihe.com/resources/sample-chapters/9780230291461_sample.pdf  
+
+* 4 books..  
+https://www.quora.com/What-is-the-best-behavioral-economics-textbook  
+1 The Foundations of Behavioral Economic Analysis by Sanjit Dhami  
+2 An Introduction to Behavioral Economics by Nick Wilkinson and Mathias Klaes  
+3 Thinking, Fast and Slow by Daniel Kahneman  
+4 Handbook of Experimental Economics(Vol. 2) by A. Roth and John H. Kagel  
+  
+1 and 2 are proper textbooks. Whereas, 3 and 4 talks more about the recent developments in Experimental and Behavioural Economics.  
+
+
+
 << General Summary >>  
 * Behavioral economics — an overview (Great Blog!)  
 http://www.blicklog.com/2012/05/01/behavioral-economics-an-overview/  
