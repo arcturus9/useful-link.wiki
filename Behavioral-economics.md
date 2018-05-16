@@ -69,4 +69,13 @@ http://journals.sagepub.com/doi/pdf/10.1177/109467050032005
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.335.3955&rep=rep1&type=pdf  
 
 
+<< TED >>  
+*  데니얼 카너먼: '기억하는 자'와 '경험하는 자'  
+https://www.ted.com/talks/daniel_kahneman_the_riddle_of_experience_vs_memory?language=ko#t-1187495  
+
+* Behavioral economist Dan Ariely (2008)  
+https://www.ted.com/talks/dan_ariely_asks_are_we_in_control_of_our_own_decisions#t-1013458  
+
+
+
 
