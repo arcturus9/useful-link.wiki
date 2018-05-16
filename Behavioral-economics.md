@@ -16,6 +16,11 @@ https://www.quora.com/What-is-the-best-behavioral-economics-textbook
 1 and 2 are proper textbooks. Whereas, 3 and 4 talks more about the recent developments in Experimental and Behavioural Economics.  
 
 
+<< lecture >>   
+* Dhami 's 5 Day Lecture contents! (2016, Great Ref List!)     
+https://www.ifw-kiel.de/ausbildung/asp/outlines/paper/2015/dhami  
+
+
 
 << General Summary >>  
 * Behavioral economics — an overview (Great Blog!)  
