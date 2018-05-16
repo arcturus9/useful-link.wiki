@@ -1,10 +1,10 @@
-# 일단 git을 시작  
+.. 일단 git을 시작  
 git init  
 
-# remote 접속  
+.. remote 접속  
 git remote add origin https://github.com/username/myproject.git  
 
-# clone하기  
+.. clone하기  
 git clone https://github.com/username/NameRepo.git NameLocalFolder  
 
 
