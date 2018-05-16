@@ -1,7 +1,9 @@
 << Book >>  
 * The Behavioral Economics Guide 2017 (nudge Author's)   
 http://eprints.lse.ac.uk/84059/1/The%20behavioral%20economics%20guide%202017.pdf  
-* An Introduction to Behavioral Economics by Nick Wilkinson and Mathias Klaes (only parts..)  
+==> Great in PART3 <Selected Behavioral Science Concepts>  
+  
+* An Introduction to Behavioral Economics by Nick Wilkinson and Mathias Klaes (only table of contents..)  
 https://www.macmillanihe.com/resources/sample-chapters/9780230291461_sample.pdf  
 
 * 4 books..  
