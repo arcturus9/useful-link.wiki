@@ -1,3 +1,17 @@
+# 일단 git을 시작  
+git init  
+
+# remote 접속  
+git remote add origin https://github.com/username/myproject.git  
+
+# clone하기  
+git clone https://github.com/username/NameRepo.git NameLocalFolder  
+
+
+
+
+
+
 
 < [비전공생을 위한 git, github 개념과 사용법 설명] 57분짜리 설명 영상  >  
 https://www.youtube.com/watch?v=JEY3X64gX4Q  
