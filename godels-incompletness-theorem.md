@@ -26,6 +26,10 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.329.8640&rep=rep1&type=
 * The incompleteness of theories of games (Journal of Philosophical Logic, 1998, site 37)    
 http://angg.twu.net/doria/tsuji98.pdf  
  ==> game theroy에 godel theorem을 적용하려 한듯   
+
+* Learning rational expectations under computability constraints(SE Spear - Econometrica: 1989)  
+http://healy.econ.ohio-state.edu/pubfiles/infomkts/litreview/Spear%20-%20Learning%20RE%20under%20Computability%20Constraints%2089.pdf  
+
   
   
 * The metalogic of economic predictions, calculations and propositions(Peter S.Albin)  
