@@ -46,8 +46,11 @@ surpasses the powers of any finite machine, or else there exist absolutely unsol
 Diophantine problems... (where the case that both terms of the disjunction are
 true is not excluded, so that there are, strictly speaking, three alternatives).
 Godel (1951/1995, p. 310; italics in the original)
-
-
+  
+* Agent‐based computational models and generative social science (JM Epstein - Complexity, 1999, site 1055)   
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.118.546&rep=rep1&type=pdf  
+ ==> bounded rationality + godel limit + basic social science ...   
+  
   
   
 * The metalogic of economic predictions, calculations and propositions(Peter S.Albin)  
