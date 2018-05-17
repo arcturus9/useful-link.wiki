@@ -25,6 +25,7 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.329.8640&rep=rep1&type=
   
 * The incompleteness of theories of games (Journal of Philosophical Logic, 1998, site 37)    
 http://angg.twu.net/doria/tsuji98.pdf  
+ ==> game theroy에 godel theorem을 적용하려 한듯   
   
   
 * The metalogic of economic predictions, calculations and propositions(Peter S.Albin)  
