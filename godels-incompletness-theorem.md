@@ -30,6 +30,24 @@ http://angg.twu.net/doria/tsuji98.pdf
 * Learning rational expectations under computability constraints(SE Spear - Econometrica: 1989)  
 http://healy.econ.ohio-state.edu/pubfiles/infomkts/litreview/Spear%20-%20Learning%20RE%20under%20Computability%20Constraints%2089.pdf  
 
+* Towards an algorithmic revolution in economic theory (KV Velupillai - Journal of Economic Surveys, 2011, site 12)  
+https://pdfs.semanticscholar.org/b1d6/15576b513a88bf1918d74b866ee3e6d67f05.pdf  
+==> 아래 괴델의 말을 인용한것이 인상적임 "인간도 finite machine 이므로, unsolvable problem이 있다"  
+[I]f the human mind were equivalent to a finite machine, then objective mathematics
+not only would be incompleatable in the sense of not being contained in
+any well-defined axiomatic system, but moreover there would exist absolutely
+unsolvable diophantine problems... . where the epithet ‘absolutely’ means that
+they would be undecidable, not just within some particular axiomatic system,
+but by any mathematical proof the human mind can conceive. So the following
+disjunctive conclusion is inevitable: Either mathematics is incompleatable in this
+sense, that its evident axioms can never be compromised in a finite rule, that
+is to say the human mind (even within the realm of pure mathematics) infinitely
+surpasses the powers of any finite machine, or else there exist absolutely unsolvable
+Diophantine problems... (where the case that both terms of the disjunction are
+true is not excluded, so that there are, strictly speaking, three alternatives).
+Godel (1951/1995, p. 310; italics in the original)
+
+
   
   
 * The metalogic of economic predictions, calculations and propositions(Peter S.Albin)  
