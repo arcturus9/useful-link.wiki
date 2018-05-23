@@ -21,5 +21,7 @@ https://github.com/dmlc/xgboost/tree/master/demo
 
 * Xgboost 설명 있을 것만 요약해서 있음 Great!  
 https://github.com/ParrotPrediction/docker-course-xgboost/tree/master/notebooks/2.%20Basics  
+(관련 Youtube)  
+https://www.youtube.com/watch?v=opQecq1pmWY&index=7&list=PLZnYQQzkMilqTC12LmnN4WpQexB9raKQG  
 
 
