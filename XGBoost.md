@@ -19,5 +19,7 @@ http://xgboost.readthedocs.io/en/latest/how_to/param_tuning.html
 * Xgboost 관련 아주 좋은 github  
 https://github.com/dmlc/xgboost/tree/master/demo  
 
+* Xgboost 설명 있을 것만 요약해서 있음 Great!  
+https://github.com/ParrotPrediction/docker-course-xgboost/tree/master/notebooks/2.%20Basics  
 
 
