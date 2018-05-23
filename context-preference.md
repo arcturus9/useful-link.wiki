@@ -9,3 +9,6 @@ https://link.springer.com/content/pdf/10.3758/BF03200406.pdf
 
 * Effect of context on performance to conditioned stimuli with mixed histories of reinforcement and nonreinforcement. (1986, Journal of Experimental Psychology: Animal , site 121)  
 http://sci-hub.hk/10.1037/0097-7403.12.1.4  
+
+* Presentation Slide [2011, Preference, Rationality & Context ]   
+http://williamstarr.net/research/chicago_2012-4up.pdf   
