@@ -16,5 +16,8 @@ https://www.kaggle.com/aharless/xgboost-lightgbm-and-ols-and-nn/code
 * Xgboost 설명 홈피(readthedocs)    
 http://xgboost.readthedocs.io/en/latest/how_to/param_tuning.html   
 
+* Xgboost 관련 아주 좋은 github  
+https://github.com/dmlc/xgboost/tree/master/demo  
+
 
 
