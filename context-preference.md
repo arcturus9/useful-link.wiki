@@ -1,7 +1,11 @@
-* Music-induced Context Preference Following Cocaine Conditioning in Rats (2011, site10)  
+* Music-induced Context Preference Following Cocaine Conditioning in Rats (2011, site 10)  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3144275/  
 
 * Contextual control of the extinction of conditioned fear: tests for the associative value of the context(1984, Journal of Experimental Psychology: Animal, site 733)  
 http://sci-hub.hk/10.1037/0097-7403.9.3.248  
 
+* Context sensitivity of conditioned suppression following preexposure to the conditioned stimulus (1992, site 47)  
+https://link.springer.com/content/pdf/10.3758/BF03200406.pdf  
 
+* Effect of context on performance to conditioned stimuli with mixed histories of reinforcement and nonreinforcement. (1986, Journal of Experimental Psychology: Animal , site 121)  
+http://sci-hub.hk/10.1037/0097-7403.12.1.4  
