@@ -77,5 +77,8 @@ https://www.ted.com/talks/daniel_kahneman_the_riddle_of_experience_vs_memory?lan
 https://www.ted.com/talks/dan_ariely_asks_are_we_in_control_of_our_own_decisions#t-1013458  
 
 
+<< 한글 요약 >>  
+* 행동경제학 - 경제학공부
+http://suyeongpark.wikia.com/wiki/%ED%96%89%EB%8F%99%EA%B2%BD%EC%A0%9C%ED%95%99_-_%EA%B2%BD%EC%A0%9C%ED%95%99%EA%B3%B5%EB%B6%80
 
 
