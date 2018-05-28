@@ -1,0 +1,7 @@
+* 퓨처플레이(류중희 대표)  
+https://besuccess.com/2017/05/tips-times-%ED%93%A8%EC%B2%98%ED%94%8C%EB%A0%88%EC%9D%B4%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EA%B3%A0-%EC%9E%88%EC%96%B4%EC%95%BC-%ED%95%A0-%EB%91%90-%EA%B0%80%EC%A7%80/  
+퓨처플레이와 산은캐피탈, 180억원 규모 기술 스타트업 투자 펀드 결성  
+http://platum.kr/archives/100859  
+
+* 스피드는 습관이다   
+http://bridge.500startups.co.kr/%EC%8A%A4%ED%94%BC%EB%93%9C%EB%8A%94-%EC%8A%B5%EA%B4%80%EC%9D%B4%EB%8B%A4/  
