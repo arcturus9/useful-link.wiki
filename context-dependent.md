@@ -11,3 +11,9 @@ https://link.springer.com/content/pdf/10.3758/BF03197629.pdf
 * Context-dependent pre-trained deep neural networks for large-vocabulary speech recognition(2012, site 1861)  
 https://s3.amazonaws.com/academia.edu.documents/34691735/dbn4lvcsr-transaslp.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1527475788&Signature=QJF24iwzROK8sN6UROeh25GxfQw%3D&response-content-disposition=inline%3B%20filename%3DContext-Dependent_Pre-Trained_Deep_Neura.pdf
 deep learning관련해서 context-dependent이용해 speech recognition에 활용    
+
+
+* A generalized form of context-dependent psychophysiological interactions (gPPI): a comparison to standard approaches(Neuroimage, 2012, site 487)  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3376181/  
+neuroimage 연구에서도 context-dependent 활용됨  
+
