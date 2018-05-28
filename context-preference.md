@@ -1,6 +1,7 @@
 * Contextual control of the extinction of conditioned fear: tests for the associative value of the context(1984, Journal of Experimental Psychology: Animal, site 733)  
 http://sci-hub.hk/10.1037/0097-7403.9.3.248  
 (Mark E. Bouton) https://scholar.google.co.kr/citations?user=JLgQXkMAAAAJ&hl=ko&oi=ao  
+이미 Mark E. Bouton에 의해서 animal에서 context preference에 대한 연구가 진행됨  
 
 * Context sensitivity of conditioned suppression following preexposure to the conditioned stimulus (1992, site 47)  
 https://link.springer.com/content/pdf/10.3758/BF03200406.pdf  
