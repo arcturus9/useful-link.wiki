@@ -6,6 +6,12 @@ https://pubsonline.informs.org/doi/abs/10.1287/mnsc.39.10.1179
 http://www.pnas.org/content/110/15/6139.full  
 ★★★ context-dependent 관련해서 decision choice 정리 잘됨 (human, monkey)  
 
+* Context and Behavioral Processes in Extinction (2005, cited 1405)
+★★★ by Mark E. Bouton  : context관련 paper많은 psychologist  
+http://learnmem.cshlp.org/content/11/5/485.full
+
+
+
 * Irrational decision-making in an amoeboid organism: transitivity and context-dependent preferences (2011, site 92)  
 http://rspb.royalsocietypublishing.org/content/278/1703/307.long  
 ★★★ "context-dependent preference" 용어 사용해서 irrational 설명(but not human)  
