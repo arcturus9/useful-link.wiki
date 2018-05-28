@@ -8,7 +8,11 @@ http://www.pnas.org/content/110/15/6139.full
 
 * Irrational decision-making in an amoeboid organism: transitivity and context-dependent preferences (2011, site 92)  
 http://rspb.royalsocietypublishing.org/content/278/1703/307.long  
-★★★ "context-dependent preference" 용어 사용해서 irrational 설명  
+★★★ "context-dependent preference" 용어 사용해서 irrational 설명(but not human)  
+
+* Context-dependent selection: The effects of decoy and phantom job candidates(1996, site 169)     
+http://sci-hub.hk/10.1006/obhd.1996.0006  
+★★★ Context-dependent selection  
 
 << >>  
 
