@@ -14,6 +14,10 @@ http://rspb.royalsocietypublishing.org/content/278/1703/307.long
 http://sci-hub.hk/10.1006/obhd.1996.0006  
 ★★★ Context-dependent selection  
 
+* Context–dependent foraging decisions in rufous hummingbirds(2003 site 125)  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1691372/pdf/12816640.pdf  
+
+
 << >>  
 
 
