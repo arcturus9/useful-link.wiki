@@ -1,6 +1,12 @@
-* Context-dependent preferences(A Tversky, I Simonson - Management science, 1993)    
+* Context-dependent preferences(A Tversky, I Simonson - Management science, 1993, site 1298)    
 https://pubsonline.informs.org/doi/abs/10.1287/mnsc.39.10.1179  
-Tversky의 논문!  
+★★★★Tversky의 논문!  
+
+* Normalization is a general neural mechanism for context-dependent decision making(2013 - National Acad Sciences, site 108)  
+http://www.pnas.org/content/110/15/6139.full  
+★★★ context-dependent 관련해서 decision choice 정리 잘됨 (human, monkey)  
+
+
 
 
 * Context-independent and context-dependent information in concepts (1982, site 848)  
