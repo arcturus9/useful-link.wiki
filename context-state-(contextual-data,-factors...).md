@@ -9,6 +9,8 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.98.6537&rep=rep1&type=p
 
 <<"contextual data" search result >>  
 * "contextual data"로 scholar에서 검색하면, paper보다 patent가 훨씬더 많이 나온다!!==> mobile관련해서 중요한 개념일듯    
+(예)  https://patents.google.com/patent/US9075883B2/en  
+
 
 * Walk and learn: Facial attribute representation learning from egocentric video and contextual data(2016, site 44)  
 https://www.cv-foundation.org/openaccess/content_cvpr_2016/app/S10-04.pdf  
