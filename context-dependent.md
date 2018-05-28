@@ -15,5 +15,7 @@ deep learning관련해서 context-dependent이용해 speech recognition에 활�
 
 * A generalized form of context-dependent psychophysiological interactions (gPPI): a comparison to standard approaches(Neuroimage, 2012, site 487)  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3376181/  
+* Context-Dependent Human Extinction Memory Is Mediated by a Ventromedial Prefrontal and Hippocampal Network  (2006 - Soc Neuroscience, site 363)  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2634865/  
 neuroimage 연구에서도 context-dependent 활용됨  
 
