@@ -2,6 +2,10 @@
 https://pubsonline.informs.org/doi/abs/10.1287/mnsc.39.10.1179  
 ★★★★Tversky의 논문!  
 
+* Context-dependent choice with nonlinear and nontransitive preferences(1988, Econometrica, cited 56)   
+http://sci-hub.hk/10.2307/1911365  
+★★ Econometrica !  
+
 * Normalization is a general neural mechanism for context-dependent decision making(2013 - National Acad Sciences, site 108)  
 http://www.pnas.org/content/110/15/6139.full  
 ★★★ context-dependent 관련해서 decision choice 정리 잘됨 (human, monkey)  
@@ -28,6 +32,11 @@ https://pdfs.semanticscholar.org/03c7/da9cbd60d25c53f2d6d35949793e2ec1fe3e.pdf
 
 * Context-dependent secondary structure formation of a designed protein sequence (1996, nature, cited 417)  
 http://www.bioinfo.org.cn/~casp/papers/design.pdf  
+
+* Context-aware SVM for context-dependent information recommendation(2006, cited 134)  
+https://www.researchgate.net/profile/Shinsuke_Nakajima/publication/4241737_Context-Aware_SVM_for_Context-Dependent_Information_Recommendation/links/5723ba8d08aef9c00b811beb/Context-Aware-SVM-for-Context-Dependent-Information-Recommendation.pdf  
+
+
 
 << >>  
 
