@@ -26,6 +26,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1691372/pdf/12816640.pdf
 * Context-dependent violations of rational choice in honeybees (Apis mellifera) and gray jays (Perisoreus canadensis)(2002, cited 217)  
 https://pdfs.semanticscholar.org/03c7/da9cbd60d25c53f2d6d35949793e2ec1fe3e.pdf  
 
+* Context-dependent secondary structure formation of a designed protein sequence (1996, nature, cited 417)  
+http://www.bioinfo.org.cn/~casp/papers/design.pdf  
+
 << >>  
 
 
