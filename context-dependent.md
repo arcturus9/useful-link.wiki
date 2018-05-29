@@ -6,6 +6,10 @@ https://pubsonline.informs.org/doi/abs/10.1287/mnsc.39.10.1179
 http://sci-hub.hk/10.2307/1911365  
 ★★ Econometrica !  
 
+* Are 'true'preferences revealed in repeated markets? An experimental demonstration of context-dependent valuations (2010, Experimental economics, cited 34)  
+https://www.nottingham.ac.uk/cedex/documents/papers/2008-12.pdf
+★★ Experimental economics!  
+
 * Normalization is a general neural mechanism for context-dependent decision making(2013 - National Acad Sciences, site 108)  
 http://www.pnas.org/content/110/15/6139.full  
 ★★★ context-dependent 관련해서 decision choice 정리 잘됨 (human, monkey)  
