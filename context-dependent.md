@@ -8,6 +8,7 @@ http://sci-hub.hk/10.2307/1911365
 
 * Are 'true'preferences revealed in repeated markets? An experimental demonstration of context-dependent valuations (2010, Experimental economics, cited 34)  
 https://www.nottingham.ac.uk/cedex/documents/papers/2008-12.pdf
+http://sci-hub.hk/10.1007/s10683-009-9226-8  
 ★★ Experimental economics!  
 
 * Normalization is a general neural mechanism for context-dependent decision making(2013 - National Acad Sciences, site 108)  
