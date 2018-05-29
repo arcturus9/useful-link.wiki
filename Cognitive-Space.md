@@ -10,3 +10,5 @@ http://www.pnas.org/content/106/31/13040.long
 * Cognitive space: Using virtual reality for large information resource management problems (1992, cited 56)   
 http://sci-hub.hk/10.1111/j.1460-2466.1992.tb00814.x  
 
+* Mathematical models of cognitive space and time(2006, cited 54)    
+https://cseweb.ucsd.edu/~goguen/pps/taspm.pdf  
