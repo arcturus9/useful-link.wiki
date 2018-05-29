@@ -23,6 +23,8 @@ http://sci-hub.hk/10.1006/obhd.1996.0006
 * Context–dependent foraging decisions in rufous hummingbirds(2003 site 125)  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1691372/pdf/12816640.pdf  
 
+* Context-dependent violations of rational choice in honeybees (Apis mellifera) and gray jays (Perisoreus canadensis)(2002, cited 217)  
+https://pdfs.semanticscholar.org/03c7/da9cbd60d25c53f2d6d35949793e2ec1fe3e.pdf  
 
 << >>  
 
