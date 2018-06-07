@@ -76,6 +76,11 @@ https://authors.library.caltech.edu/2278/1/HENbbs05.pdf
 * The evolution of altruistic punishment (2003, cited 1605)  
 http://www.pnas.org/content/100/6/3531.long  
 
+["Colin Camerer"]  
+* Neuroeconomics: How neuroscience can inform economics (2005, Journal of Economic Literature, cited 2222)  
+https://authors.library.caltech.edu/22006/2/0022051053737843.pdf  
+* Behavioral game theory(2010, cited 1913)    
+https://people.hss.caltech.edu/~camerer/NYU/bgtpublic05.pdf  
 
 < decision context > 
 * Word-of-mouth processes within a services purchase decision context (2000, J of Service research, site 1638)  
