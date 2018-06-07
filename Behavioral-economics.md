@@ -82,6 +82,14 @@ https://authors.library.caltech.edu/22006/2/0022051053737843.pdf
 * Behavioral game theory(2010, cited 1913)    
 https://people.hss.caltech.edu/~camerer/NYU/bgtpublic05.pdf  
 
+["George Loewenstein"]  
+* Time discounting and time preference: A critical review (2002, cited 5276)  
+http://sci-hub.hk/10.1257/002205102320161311  
+* Risk as feelings. (2001, cited 5050)   
+http://psycnet.apa.org/fulltext/2001-16969-005.html  
+
+
+
 < decision context > 
 * Word-of-mouth processes within a services purchase decision context (2000, J of Service research, site 1638)  
 http://journals.sagepub.com/doi/pdf/10.1177/109467050032005  
