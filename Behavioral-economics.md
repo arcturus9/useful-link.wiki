@@ -68,6 +68,13 @@ http://idv.sinica.edu.tw/kongpin/teaching/micro/rabin6.pdf
 https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.1.219  
 
 
+["Samuel Bowles"]  
+* In search of homo economicus: behavioral experiments in 15 small-scale societies (2001, cited 2410)  
+https://authors.library.caltech.edu/11498/1/HENaer01.pdf  
+* “Economic man” in cross-cultural perspective: Behavioral experiments in 15 small-scale societies (2005, cited 1426)
+https://authors.library.caltech.edu/2278/1/HENbbs05.pdf    
+
+
 < decision context > 
 * Word-of-mouth processes within a services purchase decision context (2000, J of Service research, site 1638)  
 http://journals.sagepub.com/doi/pdf/10.1177/109467050032005  
