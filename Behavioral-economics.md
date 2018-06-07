@@ -82,3 +82,6 @@ https://www.ted.com/talks/dan_ariely_asks_are_we_in_control_of_our_own_decisions
 http://suyeongpark.wikia.com/wiki/%ED%96%89%EB%8F%99%EA%B2%BD%EC%A0%9C%ED%95%99_-_%EA%B2%BD%EC%A0%9C%ED%95%99%EA%B3%B5%EB%B6%80
 
 
+<< Groups >>   
+* 링크드인 회원 3.5만명  
+https://www.behavioraleconomics.com/the-behavioral-economics-group/  
