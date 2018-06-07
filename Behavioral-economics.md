@@ -61,6 +61,12 @@ http://www.dtic.mil/get-tr-doc/pdf?AD=ADA168687
 * A behavioral model of rational choice (The quarterly journal of economics, 1955, HA Simon)  
 http://www.dtic.mil/get-tr-doc/pdf?AD=AD0604198  
 
+< Behavioral Game Theory >
+* [Matthew Rabin] Incorporating fairness into game theory and economics (1993, American Economic Journal, cited 5671)  
+http://idv.sinica.edu.tw/kongpin/teaching/micro/rabin6.pdf  
+* Anomalies: risk aversion (2001, M Rabin, RH Thaler - Journal of Economic perspectives, cited 942)  
+https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.1.219  
+
 
 < decision context > 
 * Word-of-mouth processes within a services purchase decision context (2000, J of Service research, site 1638)  
