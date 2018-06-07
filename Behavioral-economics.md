@@ -68,11 +68,13 @@ http://idv.sinica.edu.tw/kongpin/teaching/micro/rabin6.pdf
 https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.1.219  
 
 
-["Samuel Bowles"]  
+["Samuel Bowles", "Herbert gintis"]   
 * In search of homo economicus: behavioral experiments in 15 small-scale societies (2001, cited 2410)  
 https://authors.library.caltech.edu/11498/1/HENaer01.pdf  
 * “Economic man” in cross-cultural perspective: Behavioral experiments in 15 small-scale societies (2005, cited 1426)
 https://authors.library.caltech.edu/2278/1/HENbbs05.pdf    
+* The evolution of altruistic punishment (2003, cited 1605)  
+http://www.pnas.org/content/100/6/3531.long  
 
 
 < decision context > 
