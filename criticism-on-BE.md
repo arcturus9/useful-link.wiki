@@ -24,3 +24,19 @@ Gigerenzer's view: Like K&T, he acknowledges that people rely often on heuristic
 * Gigerenzer's normative critique of Kahneman and Tversky  
 https://philpapers.org/archive/VRAGNC.pdf  
 
+
+* Why We Do What We Do (Behavioral economics under attack.)   
+http://www.slate.com/articles/life/ft/2011/01/why_we_do_what_we_do.html  
+
+
+* Criticism from Wikipedia
+https://en.wikipedia.org/wiki/Behavioral_economics  
+(1) 응답자에 일회성 의사 결정 문제에만 적용됨. 설문조사와 실제 market은 다르다는 주장.  
+- 일반화 된 경제 행위가 아닌 의사 결정의 모델이며 실험 참여자 나 설문 응답자에게 일회성 의사 결정 문제에 대해서만 적용될 수 있다고 지적  
+
+(2) 일관된 이론이 없어 관찰의 모음일 뿐  
+- 많은 수사학에도 불구하고 실제로 일관된 행동 이론이 없다는 것. 느슨하게 관련되거나 관련이없는 관찰의 모음.  
+
+(3) 설문 조사 기법에 회의적.   
+- 전통적인 경제학자들은 행동 경제학이 광범위하게 사용하는 실험 및 설문 조사 기법에 회의적. 경제학자들은 일반적으로 경제적 가치의 결정에서 명시된 선호도 (설문 조사)보다 선호도를 강조. 실험 및 설문 조사는 체계적 편향, 전략적 행동 및 인센티브 호환성의 위험이 있음.  
+Traditional economists are also skeptical of the experimental and survey-based techniques which behavioral economics uses extensively. Economists typically stress revealed preferences over stated preferences (from surveys) in the determination of economic value. Experiments and surveys are at risk of systemic biases, strategic behavior and lack of incentive compatibility  
