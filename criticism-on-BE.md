@@ -29,8 +29,9 @@ https://philpapers.org/archive/VRAGNC.pdf
 http://www.slate.com/articles/life/ft/2011/01/why_we_do_what_we_do.html  
 
 
-* Criticism from Wikipedia
-https://en.wikipedia.org/wiki/Behavioral_economics  
+* Criticism from Wikipedia  
+https://en.wikipedia.org/wiki/Behavioral_economics    
+
 (1) 응답자에 일회성 의사 결정 문제에만 적용됨. 설문조사와 실제 market은 다르다는 주장.  
 - 일반화 된 경제 행위가 아닌 의사 결정의 모델이며 실험 참여자 나 설문 응답자에게 일회성 의사 결정 문제에 대해서만 적용될 수 있다고 지적  
 
