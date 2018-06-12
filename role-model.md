@@ -1,6 +1,6 @@
-==========================  
+----------  
 Heros  
-==========================  
+----------  
 * Herbert A. Simon(1916-2001)  [cited 326,742]  
 https://en.wikipedia.org/wiki/Herbert_A._Simon  
 1955(39) - "A behavioral model of rational choice" [cited 15,053]  
