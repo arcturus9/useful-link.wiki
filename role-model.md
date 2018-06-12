@@ -15,9 +15,9 @@ https://en.wikipedia.org/wiki/Claude_Shannon
 * Daniel Kahneman   
 (1934-)  [cited 324,673]   
 https://en.wikipedia.org/wiki/Daniel_Kahneman  
-1974(40) - "Judgment under uncertainty: Heuristics and biases" [cited  45,514]
-1979(45) - "Prospect theory: An analysis of decision under risk" [cited 50,369]
-1984(50) - "Choices, values, and frames." [cited 12,439]
+1974(40) - "Judgment under uncertainty: Heuristics and biases" [cited  45,514]  
+1979(45) - "Prospect theory: An analysis of decision under risk" [cited 50,369]  
+1984(50) - "Choices, values, and frames." [cited 12,439]  
 2011(77) - "Thinking, fast and slow" [cited 17227]  
 
 * Francis Crick  
