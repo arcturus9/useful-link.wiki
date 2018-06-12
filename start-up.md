@@ -1,3 +1,8 @@
+* 튜더링  
+https://brunch.co.kr/@insight-kmh/17  
+한해 30배 성장하는동안 일어난 일들  
+
+
 * 아크릴  
 http://platum.kr/archives/99780  
 http://www.venturesquare.net/762764  
