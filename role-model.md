@@ -8,7 +8,7 @@ https://en.wikipedia.org/wiki/Herbert_A._Simon
 1996(80) - "The sciences of the artificial" [cited 24,606]  
 
 * Claude Shannon  
-(1916-2001)  [cited minimum 106,579~]
+(1916-2001)  [cited minimum 106,579~]  
 https://en.wikipedia.org/wiki/Claude_Shannon  
 1948(32) - "A mathematical theory of communication" [cited 106,579]
 
