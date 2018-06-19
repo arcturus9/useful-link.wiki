@@ -8,3 +8,6 @@ http://bridge.500startups.co.kr/%EC%8A%A4%ED%94%BC%EB%93%9C%EB%8A%94-%EC%8A%B5%E
 
 * 위버플(SNEK) - 금융정보 검색  
 https://www.bloter.net/archives/223262  
+
+* 교육 플랫폼 메스프레소, 50억 투자 유치(콴다, QandA)    
+http://www.venturesquare.net/764464  
