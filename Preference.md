@@ -6,3 +6,8 @@ https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/22418/slovic_340.pd
 The research reviewed in this article is most compatible with the third view of preference as a constructive, context-dependent process."  
 —Tversky & Thaler (1990, p. 210)
 
+<"rational choice" relativity 검색 결과>  
+* Paradigm shift: from rational choice to perspective (KR Monroe - International Political Science Review, 2001, cited 96)  
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.850.2148&rep=rep1&type=pdf  
+(정치학에서도 패러다임 전환에 대해 이야기 하고 있음!)  
+
