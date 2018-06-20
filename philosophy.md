@@ -9,3 +9,9 @@ https://ko.wikipedia.org/wiki/%EB%9F%AC%EC%BB%A4%ED%86%A0%EC%8B%9C_%EC%9E%84%EB%
 
 * 고르기아스  
 http://pakebi.com/etc/20alasfl2/iwlas211a2f/bm6-91oals.html  
+
+
+* Theory of forms  
+https://en.wikipedia.org/wiki/Theory_of_forms  
+(from https://en.wikipedia.org/wiki/Economics)    
+
