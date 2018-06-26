@@ -1,3 +1,13 @@
+< relativity "rational choice" 검색 >  
+  
+* THE ECONOMIC THEORY OF RELATIVITY 블로그   
+http://www.rollingalpha.com/2013/07/31/the-economic-theory-of-relativity/  
+
+* Toward a Relativity Theory of Rationality  
+http://dip38.psi.uniroma1.it/servizi/dppss2012/sites/default/files/D38_seminario_20091020_kruglanski_on_Rationality.pdf  
+https://guilfordjournals.com/doi/abs/10.1521/soco.2009.27.5.639  
+
+
   < Local rationality >   
 
 * complexity and local rationality (blog)  
