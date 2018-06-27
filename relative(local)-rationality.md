@@ -2,7 +2,7 @@
   
 * THE ECONOMIC THEORY OF RELATIVITY 블로그   
 http://www.rollingalpha.com/2013/07/31/the-economic-theory-of-relativity/  
-illusion 개념 이용해서 relativity설명  
+illusion 개념 이용해서 relativity설명 ==> 내 생각과 완벽히 일치!!    
 
 * Toward a Relativity Theory of Rationality  
 http://dip38.psi.uniroma1.it/servizi/dppss2012/sites/default/files/D38_seminario_20091020_kruglanski_on_Rationality.pdf  
