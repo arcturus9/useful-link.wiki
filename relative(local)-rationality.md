@@ -6,6 +6,16 @@ http://www.rollingalpha.com/2013/07/31/the-economic-theory-of-relativity/
 * Toward a Relativity Theory of Rationality  
 http://dip38.psi.uniroma1.it/servizi/dppss2012/sites/default/files/D38_seminario_20091020_kruglanski_on_Rationality.pdf  
 https://guilfordjournals.com/doi/abs/10.1521/soco.2009.27.5.639  
+https://s3.amazonaws.com/academia.edu.documents/34026829/Kruglanski__A._W.___Orehek__E._2009._Toward_a_relativity_theory_of_rationality.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1530061803&Signature=7YFMIUSBod88KMzXNoMYUhUgosw%3D&response-content-disposition=inline%3B%20filename%3DKruglanski_A._W._and_Orehek_E._2009_._To.pdf  
+
+* Rational choice, context dependence, and the value of information in European starlings (E Freidin, A Kacelnik - Science, 2011, cited 42)  
+http://www.academia.edu/download/31653162/Freidin_Kacelnik_Science_2011.pdf  
+  
+* Game relativity: How context influences strategic decision making. (Journal of Experimental Psychology: Learning …, 2006, cited 92)  
+http://www.dectech.co.uk/publications/LinksNick/ReasoningAndDecisionMaking/Game%20Relativity%20---%20How%20Context%20Influences%20Strategic%20Decisio.pdf  
+
+* The Relative Relativity of Material and Experiential Purchases (cited 313)  
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.865.2000&rep=rep1&type=pdf  
 
 
   < Local rationality >   
