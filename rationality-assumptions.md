@@ -12,3 +12,8 @@ https://en.wikipedia.org/wiki/Expected_utility_hypothesis
 
 * Mathematical model  
 https://en.wikipedia.org/wiki/Mathematical_model  
+
+* Rational fools: A critique of the behavioral foundations of economic theory (AK Sen - Philosophy & Public Affairs, 1977, cited 4463)  
+http://www.sigervanbrabant.be/docs/AMARTYA-SEN--Rational-Fools.pdf  
+<"avoidance of the issue">   
+Borrowing from the terminology used in connection with taxation, if the Arrow-Hahn justification of the assumption of egoism amounts to an avoidance of the issue, the revealed preference approach looks more like a robust piece of evasion. 
