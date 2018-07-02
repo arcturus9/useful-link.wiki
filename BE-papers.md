@@ -52,3 +52,11 @@ http://idv.sinica.edu.tw/kongpin/teaching/contract/levin2.pdf
 * Multiple dimensions of private information: evidence from the long-term care insurance market (A Finkelstein, K McGarry - American Economic Review, 2006, cited 606)  
 http://users.nber.org/~afinkels/papers/Finkelstein%20McGarry%20LTC%20Insurance%20August%2004.pdf  
 * The Oregon health insurance experiment: evidence from the first year (A Finkelstein, S Taubman, B Wright… - The Quarterly journal …, 2012, cited 833)  
+
+< Raj Chetty (2013) >
+* Salience and taxation: Theory and evidence (R Chetty, A Looney, K Kroft - American economic review, 2009, cited 1333)   
+https://dash.harvard.edu/bitstream/handle/1/9748525/Chetty_SalienceTaxation.pdf  
+
+* Where is the land of opportunity? The geography of intergenerational mobility in the United States(the United States
+R Chetty, N Hendren, P Kline… - The Quarterly Journal of …, 2014, cited )  
+https://dash.harvard.edu/bitstream/handle/1/30750027/mobility_geo.pdf?sequence=1  
