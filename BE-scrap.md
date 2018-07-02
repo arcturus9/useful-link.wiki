@@ -4,3 +4,6 @@ http://biz.chosun.com/site/data/html_dir/2015/07/16/2015071601782.html
 두 번째 책은 경제학자 앨버트 O. 허쉬만이 쓴 ‘열정과 이해관계’였다. 경제학이 발전하면서 이기심의 비중이 커진 경제사상사를 다룬 책이다.  
 최 교수는 마지막으로 아담스미스의 ‘도덕감정론’의 일독을 권했다  
 
+* The coevolution of parochial altruism and war (JK Choi, S Bowles - science, 2007 , cited 844)  
+http://www.uvm.edu/pdodds/files/papers/others/everything/choi2007a.pdf   
+
