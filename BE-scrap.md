@@ -7,3 +7,8 @@ http://biz.chosun.com/site/data/html_dir/2015/07/16/2015071601782.html
 * The coevolution of parochial altruism and war (JK Choi, S Bowles - science, 2007 , cited 844)  
 http://www.uvm.edu/pdodds/files/papers/others/everything/choi2007a.pdf   
 
+* 사뮤엘 보울스 (+루터킹+CoreEcon textbook)  
+https://en.wikipedia.org/wiki/Samuel_Bowles_(economist)  
+https://en.wikipedia.org/wiki/Poor_People%27s_Campaign  
+https://www.core-econ.org/login/  
+
