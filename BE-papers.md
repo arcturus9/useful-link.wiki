@@ -3,8 +3,28 @@ http://www.its.caltech.edu/~camerer/ribe239.pdf
 
 * Behavioral economics: Past, present, future (2016, Thaler)  
 http://sci-hub.tw/10.1257/aer.106.7.1577
+  
+1. PT  
+2. "ultimatum" bargaining experiments  
+3. effect of context  
+4. reference dependent  
+5. framing effect  
+6. anchoring effect  
+7. preference reversal  
+8. context effects  
 
-
+1) reference-dependence and loss aversion  
+2) Preferences over risky and uncertain outcomes  
+3) Intertemporal choice / Time discount  
+4) Fairness and social preferences  
+5) Behavioral game theory  
+  
+APPLICATIONS  
+1> Macroeconomics and Saving  
+2> Labor economics  
+3> Finance  
+4> NEW FOUNDATIONS  
+  
 
 * 행태경제학의 등장과 경제학의 미래 (이준구, 2008)   
 미국경제학회는 2년에 한 번씩 40세 이하의 전도유망한 경제학자를 선발해 클라크메달(J. B. Clark medal)을 수여하고 있다.  
