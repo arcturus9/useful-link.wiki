@@ -11,3 +11,8 @@ https://www.bloter.net/archives/223262
 
 * 교육 플랫폼 메스프레소, 50억 투자 유치(콴다, QandA)    
 http://www.venturesquare.net/764464  
+
+* B2B스타트업에서의 Lean UX (Strevus 김희선)
+http://story.pxd.co.kr/832    
+https://www.linkedin.com/in/hisunkim/   
+
