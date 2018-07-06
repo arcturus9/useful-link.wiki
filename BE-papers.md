@@ -31,6 +31,8 @@ APPLICATIONS
 행태경제학적 관점에서 금융이론을 연구해 온 쉴라이퍼(A. Shleifer)가 1999년의 수상자로 선발된 데 이어, 2001년에는 행태경제학계의 떠오르는 별이라고 할 수 있는 래빈(M. Rabin)이 연이어 수상자로 선발되었다.   
 나아가 2002년에는 행태경제학의 선구자라고 할 수 있는 카네만(D. Kahneman)이 노벨경제학상 수상자로 선정되었다.  
 
+<< 클라크메달(J. B. Clark medal)을 수여자 명단(참고용) >> 
+
 < A Shleifer(1999) >  
 * The Limits of Arbitrage (A Shleifer, RW Vishny - The Journal of Finance, 1997, cited 4821)  
 https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.1997.tb03807.x  
@@ -80,6 +82,9 @@ https://dash.harvard.edu/bitstream/handle/1/9748525/Chetty_SalienceTaxation.pdf
 * Where is the land of opportunity? The geography of intergenerational mobility in the United States(the United States
 R Chetty, N Hendren, P Kline… - The Quarterly Journal of …, 2014, cited )  
 https://dash.harvard.edu/bitstream/handle/1/30750027/mobility_geo.pdf?sequence=1  
+
+  
+<< 다시 BE관련 주요 저자들 >>  ------
 
 
 < Loewenstein >  
