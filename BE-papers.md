@@ -80,3 +80,21 @@ https://dash.harvard.edu/bitstream/handle/1/9748525/Chetty_SalienceTaxation.pdf
 * Where is the land of opportunity? The geography of intergenerational mobility in the United States(the United States
 R Chetty, N Hendren, P Kline… - The Quarterly Journal of …, 2014, cited )  
 https://dash.harvard.edu/bitstream/handle/1/30750027/mobility_geo.pdf?sequence=1  
+
+
+< Loewenstein >  
+* Time discounting and time preference: A critical review(2002, S Frederick, G Loewenstein, T O'donoghue Journal of economic literature, cited 5321))  
+http://sci-hub.tw/http://pubs.aeaweb.org/doi/abs/10.1257/002205102320161311  
+  Time Discounting에 대하여 자세하게 설명 잘되어있음 !!
+  
+* Risk as feelings.(2001, GF Loewenstein, EU Weber, CK Hsee, N Welch Psychological bulletin, cited 5087)  
+http://faculty.chicagobooth.edu/workshops/marketing/PDF/RiskAsFeelings.2001.pdf  
+  [Emotion]의 역할에 대하여 Block Diagram으로 비교 설명 하였음.
+  
+* The role of affect in decision making (2003, G Loewenstein, JS Lerner Handbook of affective science, cited 1570)  
+http://www.contrib.andrew.cmu.edu/~gl20/GeorgeLoewenstein/Papers_files/pdf/RoleofEffectEmotion.pdf  
+ 
+* Some empirical evidence on dynamic inconsistency(R Thaler - Economics letters, 1981 , cited 2042)  
+http://sci-hub.tw/10.1016/0165-1765(81)90067-7  
+Loewenstein이 "Time discounting and time preference"에서 언급한 Time Disount에 대한 예제 내용이 있음 (할인율 345%)
+
