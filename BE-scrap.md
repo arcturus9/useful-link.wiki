@@ -12,3 +12,5 @@ https://en.wikipedia.org/wiki/Samuel_Bowles_(economist)
 https://en.wikipedia.org/wiki/Poor_People%27s_Campaign  
 https://www.core-econ.org/login/  
 
+* Terrance Odean (behavioral finance)    
+https://en.wikipedia.org/wiki/Terrance_Odean  
