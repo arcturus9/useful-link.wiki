@@ -9,6 +9,8 @@ https://en.wikipedia.org/wiki/Context_principle
 * Decision space & information space  
 SPIE Conference V3.0(2015) slide    
 https://www.slideshare.net/RobertFry2/spie-conference-v30
+Information_space  
+https://en.wikipedia.org/wiki/Information_space  
 
 
 * Context-space mapping and enterprise-architecture  
