@@ -1,0 +1,3 @@
+
+* Modeling context information in pervasive computing systems (2001, International Conference on Pervasive Computing, cited 835)    
+https://espace.library.uq.edu.au/data/UQ_10713/Pervasive2002_fi.pdf?Expires=1531873828&Signature=bt0CCHgKEkSJqfAyVNIfI5oLJT6W9nchMp6LlddPgQdw-LTEi01qjFUhHjvahZnS~dcysGEVAKsDhMW8rQj11JNFYTpjewNNUpwd1w5g99-h4rWpKqrRM~6Gog95Rqk1ps07pmy3PALFfmzAYc3i9ZFx~xdFTdnTI0gP88k9s~pKV-fwenuhaS2peree-sO9GjF5~aeWw6qcPqOfYb0bo2NyJhpKKBssFifrWYqvLR043jVpbMrzkX7NwsW6KHMo01NANdCOyznN5Tcn-~qO6zqs6lhKZR8a6td0QafJFrhzKd6FaccRv2o~VrXDpWF6rF2CU8r5KLSdY3XVjqBXYQ__&Key-Pair-Id=APKAJKNBJ4MJBJNC6NLQ  
