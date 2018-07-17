@@ -1,4 +1,4 @@
-## axiom(공리, 사실로 받아들인것)  
+### axiom(공리, 사실로 받아들인것)  
  - which is accepted as true for that particular branch  
 * theorem(정리, 사실임이 증명된것)  
  - which has been proved to be true from whichever axioms relevant to that particular branch  
