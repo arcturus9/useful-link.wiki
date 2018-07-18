@@ -103,3 +103,6 @@ http://www.contrib.andrew.cmu.edu/~gl20/GeorgeLoewenstein/Papers_files/pdf/Roleo
 http://sci-hub.tw/10.1016/0165-1765(81)90067-7  
 Loewenstein이 "Time discounting and time preference"에서 언급한 Time Disount에 대한 예제 내용이 있음 (할인율 345%)
 
+<Joseph E. Stiglitz>  
+* Credit rationing in markets with imperfect information (JE Stiglitz, A Weiss, The American economic review, cited 17470)   
+https://sci-hub.tw/10.2307/1802787  
