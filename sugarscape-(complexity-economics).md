@@ -7,4 +7,7 @@ pdf가 없음 ㅠㅜ
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.118.546&rep=rep1&type=pdf   
 
 
+* GitHub Code  
+https://github.com/artsimboldo/sugarscape  
+
 
