@@ -106,3 +106,12 @@ Loewenstein이 "Time discounting and time preference"에서 언급한 Time Disou
 <Joseph E. Stiglitz>  
 * Credit rationing in markets with imperfect information (JE Stiglitz, A Weiss, The American economic review, cited 17470)   
 https://sci-hub.tw/10.2307/1802787  
+
+<C.F. Camerer>
+* Behavioral game theory: Experiments in strategic interaction (CF Camerer - 2011, cited 7762)  
+
+* Neuroeconomics: How neuroscience can inform economics (C Camerer, G Loewenstein, D Prelec - Journal of economic Literature, 2005, cite 2254)  
+https://authors.library.caltech.edu/22006/2/0022051053737843.pdf  
+
+* Artificial intelligence and behavioral economics (CF Camerer - Economics of Artificial Intelligence, 2017, cited 2)  
+http://www.nber.org/chapters/c14013.pdf  
