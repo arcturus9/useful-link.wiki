@@ -4,6 +4,10 @@
 http://sci-hub.tw/10.1126/science.1134239  
 50/50 gamble상황에서 뇌의 반응 측정 결과   
 
+* Amygdala damage eliminates monetary loss aversion (B De Martino, CF Camerer… - Proceedings of the …, 2010, cited 322)  
+http://www.pnas.org/content/pnas/107/8/3788.full.pdf  
+amydala를 제거하면 loss aversion 사라지는 실험 결과  
+
 * Sensitivity of the brain to loss aversion during risky gambles.(JC Dreher 저술 - ‎2007, cited 34)  
 http://sci-hub.tw/10.1016/j.tics.2007.05.006  
 These results challenge the common view that loss aversion engages a distinct emotion-related brain network (e.g. amygdala and insula).  
