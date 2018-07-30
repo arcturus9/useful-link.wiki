@@ -8,6 +8,7 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.118.546&rep=rep1&type=p
 
 
 * GitHub Code  
+https://github.com/tommlogan/sugarscape  
 https://github.com/artsimboldo/sugarscape  
 
 
