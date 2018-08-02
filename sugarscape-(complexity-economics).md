@@ -12,3 +12,6 @@ https://github.com/tommlogan/sugarscape
 https://github.com/artsimboldo/sugarscape  
 
 
+<Agent-based Modeling>
+* From factors to factors: computational sociology and agent-based modeling  (MW Macy, R Willer - Annual review of sociology, 2002, cited 1432)  
+http://sct.uab.cat/lsds/sites/sct.uab.cat.lsds/files/FROM%20FACTORS%20TO%20ACTORS%20(Macy%20and%20Willer%202002).pdf  
