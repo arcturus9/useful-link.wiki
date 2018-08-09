@@ -7,3 +7,4 @@ http://www.pnas.org/content/pnas/99/suppl_3/7280.full.pdf
 
 * Varieties of agents in agent-based computational economics: A historical and an interdisciplinary perspective (SH Chen - Journal of Economic Dynamics and Control, 2012, cited 99)  
 http://www2.econ.iastate.edu/tesfatsi/ACEHistoricalSurvey.SHCheng2011.pdf  
+리뷰 내용 아주 좋음. 4가지로 분류해서 설명  
