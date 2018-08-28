@@ -10,6 +10,10 @@ https://www.researchgate.net/profile/Daniel_Friedman/publication/24058304_Evolut
 
  < risk preference evolution >로  검색  
 
-* Evolution of risk preference is determined by reproduction dynamics, life history, and population size (Scientific reports, 2017 - nature.com, cited 3)  
+* Evolution of risk preference is determined by reproduction dynamics, life history, and population size (Scientific reports, 2017 - nature.com, O Kolodny, C Stern,  cited 3)  
 https://sci-hub.tw/10.1038/s41598-017-06574-5  
 
+< O Kolodny > 로 검색 중 흥미로운 topic
+
+* Cultural evolutionary theory: How culture evolves and why it matters (N Creanza, O Kolodny, MW Feldman, Proceedings of the National Academy of Sciences  2017, cited 17) 
+http://www.pnas.org/content/pnas/early/2017/07/19/1620732114.full.pdf  
