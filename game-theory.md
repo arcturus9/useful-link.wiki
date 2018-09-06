@@ -6,3 +6,30 @@ https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy
 
 * Agent-based_computational_economics  
 https://en.wikipedia.org/wiki/Agent-based_computational_economics  
+
+
+ < Book >  
+* Behavioral game theory: Experiments in strategic interaction (CF Camerer - 2011, cited 7806)  
+ 
+* A Course in Game Theory (MJ Osborne, A Rubinstein - 1994, cited 8055)  
+https://s3.amazonaws.com/academia.edu.documents/39075371/A_Course_in_Game_Theory.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1536219248&Signature=9MMmMxhpMCO6m3%2BN%2BJGWNG8NiJo%3D&response-content-disposition=inline%3B%20filename%3DA_Course_in_Game_Theory.pdf  
+
+* Game theory(RB Myerson - 2013 , cited 6264)  
+
+
+* An introduction to game theory (MJ Osborne - 2004, cited 2457)
+https://s3.amazonaws.com/academia.edu.documents/36742735/An_introduction_to_game_theory.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1536219062&Signature=bctHG8G3iGVAgBTHWYFHmnx7XCY%3D&response-content-disposition=inline%3B%20filename%3DAn_introduction_to_game_theory.pdf  
+
+
+
+
+
+
+
+* An Introduction to Game Theory(2007)  
+http://home.ku.edu.tr/~lkockesen/teaching/econ333/lectnotes/uggame.pdf  
+*  ESSENTIALS OF GAME THEORY (2008)  
+http://physics.ujep.cz/~jskvor/KVM/TeorieHer/shoham.pdf  
+*  Game Theory (2014)  
+http://www.matthew-hoelle.com/1/75/resources/document_691_1.pdf  
+
