@@ -19,3 +19,6 @@ http://biz.chosun.com/site/data/html_dir/2017/10/09/2017100901591.html
 
 * [리차드 세일러 칼럼] 합리적인 인간을 가정하는 경제학이 놓치고 있는 것 (2015, 뉴욕타임즈/뉴스페퍼민트)  
 http://newspeppermint.com/2015/05/12/thaler/  
+
+* 게임을 위한 행동 경제학 (2013, 블로그)  
+https://medium.com/@popipoo/%EA%B2%8C%EC%9E%84%EA%B3%BC-%ED%96%89%EB%8F%99%EA%B2%BD%EC%A0%9C%ED%95%99-39c0f49e20c9  
