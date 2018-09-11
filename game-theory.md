@@ -39,3 +39,12 @@ https://en.wikipedia.org/wiki/Gambler%27s_ruin
 * Gambler's Ruin : 수학적 엄밀한 정의  
 http://www.columbia.edu/~ks20/FE-Notes/4700-07-Notes-GR.pdf  
 
+
+* An economic survival game(koichi miyasawa ! - 1961, cited 51)   
+https://www.princeton.edu/~erp/ERParchives/archivepdfs/M31.pdf  
+https://www.princeton.edu/~erp/ERParchives/archivepdfs/M25.pdf  
+Oskar Morgenstern의 연구원이었음!!!  ( https://en.wikipedia.org/wiki/Oskar_Morgenstern )
+
+* Games of economic survival (M Shubik, GL Thompson - Naval Research Logistics Quarterly, 1959, cited 90)  
+https://onlinelibrary.wiley.com/doi/abs/10.1002/nav.3800060203  
+
