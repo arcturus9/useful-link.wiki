@@ -50,4 +50,5 @@ https://onlinelibrary.wiley.com/doi/abs/10.1002/nav.3800060203
 
 * Coursera  
 http://web.stanford.edu/~jacksonm/GTOC-Syllabus.html  (Game Theory I)  
+https://www.coursera.org/learn/game-theory-1/home/welcome  
 http://web.stanford.edu/~jacksonm/GTOC-II-Syllabus.html  (Game Theory II)  
