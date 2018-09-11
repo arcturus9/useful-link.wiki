@@ -48,3 +48,6 @@ Oskar Morgenstern의 연구원이었음!!!  ( https://en.wikipedia.org/wiki/Oska
 * Games of economic survival (M Shubik, GL Thompson - Naval Research Logistics Quarterly, 1959, cited 90)  
 https://onlinelibrary.wiley.com/doi/abs/10.1002/nav.3800060203  
 
+* Coursera  
+http://web.stanford.edu/~jacksonm/GTOC-Syllabus.html  (Game Theory I)  
+http://web.stanford.edu/~jacksonm/GTOC-II-Syllabus.html  (Game Theory II)  
