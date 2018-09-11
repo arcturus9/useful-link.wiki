@@ -33,3 +33,9 @@ http://physics.ujep.cz/~jskvor/KVM/TeorieHer/shoham.pdf
 *  Game Theory (2014)  
 http://www.matthew-hoelle.com/1/75/resources/document_691_1.pdf  
 
+
+* Gambler's Ruin  
+https://en.wikipedia.org/wiki/Gambler%27s_ruin  
+* Gambler's Ruin : 수학적 엄밀한 정의  
+http://www.columbia.edu/~ks20/FE-Notes/4700-07-Notes-GR.pdf  
+
