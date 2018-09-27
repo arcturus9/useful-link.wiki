@@ -1,6 +1,9 @@
 * Game_theory  
 https://en.wikipedia.org/wiki/Game_theory  
 
+* Equilibrium Points in n-Person Games (JF Nash, , 1950, PNAS, cited 7380)  
+https://web.calpoly.edu/~aamendes/GTweb/Nash.pdf  
+
 * Evolutionarily_stable_strategy    
 https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy  
 
