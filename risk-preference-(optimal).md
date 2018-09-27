@@ -6,9 +6,19 @@ Here we identify a scenario in which the fourfold pattern is in fact rational, i
 * The fourfold pattern of risk attitudes in choice and pricing tasks (2010, The Economic Journal, cited 79)  
 https://darkwing.uoregon.edu/~harbaugh/Papers/HKV%20Fourfold%20EJ%202010.pdf  
 
+* Weighing risk and uncertainty (A Tversky, CR Fox - Psychological review, 1995, cited 1026)  
+http://personal.anderson.ucla.edu/policy.area/faculty/fox/pr95.pdf  
+
+* Frame-Dependent Utility Theory (M Schneider - gtcenter.org , cited 0, Doctoral Thesis)  
+https://pdfs.semanticscholar.org/39ab/eda443470b40df22a904f80d385adc86ed0b.pdf  
+
 
 * Examining risk attitudes (2004, Complexity )  
 https://onlinelibrary.wiley.com/doi/pdf/10.1002/cplx.20032  
 
+
+* Risk_neutral_preferences  
+https://en.wikipedia.org/wiki/Risk_neutral_preferences  
+https://en.wikipedia.org/wiki/Risk-neutral_measure  
 
 
