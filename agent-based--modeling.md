@@ -8,3 +8,8 @@ http://www.pnas.org/content/pnas/99/suppl_3/7280.full.pdf
 * Varieties of agents in agent-based computational economics: A historical and an interdisciplinary perspective (SH Chen - Journal of Economic Dynamics and Control, 2012, cited 99)  
 http://www2.econ.iastate.edu/tesfatsi/ACEHistoricalSurvey.SHCheng2011.pdf  
 리뷰 내용 아주 좋음. 4가지로 분류해서 설명  
+
+
+* Agent-based modeling: A new approach for theory building in social psychology(ER Smith, FR Conrey - Personality and social psychology …, 2007, cited 305)  
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.8262&rep=rep1&type=pdf  
+
