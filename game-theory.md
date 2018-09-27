@@ -4,6 +4,9 @@ https://en.wikipedia.org/wiki/Game_theory
 * Equilibrium Points in n-Person Games (JF Nash, , 1950, PNAS, cited 7380)  
 https://web.calpoly.edu/~aamendes/GTweb/Nash.pdf  
 
+* Non-cooperative games (J Nash - Annals of mathematics, 1951 , cited 10096)  
+http://www.lsi.upc.edu/~ia/nash51.pdf  
+
 * Evolutionarily_stable_strategy    
 https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy  
 
@@ -25,7 +28,8 @@ https://s3.amazonaws.com/academia.edu.documents/36742735/An_introduction_to_game
 
 
 
-
+* Kakutani_fixed-point_theorem  
+https://en.wikipedia.org/wiki/Kakutani_fixed-point_theorem  
 
 
 
