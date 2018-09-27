@@ -22,3 +22,5 @@ https://en.wikipedia.org/wiki/Risk_neutral_preferences
 https://en.wikipedia.org/wiki/Risk-neutral_measure  
 
 
+* Risk, ambiguity, and the Savage axioms  (D Ellsberg - The quarterly journal of economics, 1961, cited 7689)  
+https://sci-hub.tw/10.2307/1884324  
