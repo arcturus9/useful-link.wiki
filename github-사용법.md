@@ -4,6 +4,10 @@ git init
 .. remote 접속  
 git remote add origin https://github.com/username/myproject.git  
 
+.. origin 조회 및 변경
+git remote -v
+git remote set-url origin https://github.com/username/myproject.git  
+
 .. clone하기  
 git clone https://github.com/username/NameRepo.git NameLocalFolder  
 
