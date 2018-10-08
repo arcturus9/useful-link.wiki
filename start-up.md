@@ -14,3 +14,7 @@ http://riiid.co/kr/
 http://platum.kr/archives/53940
 2014년 5월에 설립된 뤼이드(Riiid!)는 모바일 오답노트 ‘리노트(Renote!)’를 제작해 32만 건 이상의 오답 데이터을 분석했다.  
 지난 해 10월에는 독자적으로 구축한 알고리듬을 토대로 데이터 마이닝과 머신 러닝을 접목한 어댑티브 러닝 플랫폼 산타(Santa!)를 개발했다. 현재 어댑티브 토익 학습 솔루션 산타토익(Santa for TOEIC)을 서비스 중이다.  
+
+
+* AI 스타트업 '에이아이트릭스',NIPS에 논문 7편 발표  
+http://www.irobotnews.com/news/articleView.html?idxno=15141  
