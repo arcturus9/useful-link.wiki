@@ -16,3 +16,6 @@ http://www.venturesquare.net/764464
 http://story.pxd.co.kr/832    
 https://www.linkedin.com/in/hisunkim/   
 
+* 퍼셉티브 오토마타  
+http://www.irobotnews.com/news/articleView.html?idxno=15191  
+2014년 설립된 퍼셉티브 오토마타는 비전 센서와 정신물리학(Psychophysics)을 기반으로 인간 행동을 예측하는 인공지능 기술을 전문적으로 연구하는 업체  
