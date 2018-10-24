@@ -10,4 +10,8 @@ https://infoscience.epfl.ch/record/30017/files/CMU-RI-TR-02-29.pdf
 * Emotional intelligence as a standard intelligence.(JD Mayer, P Salovey, DR Caruso, G Sitarenios - 2001 - psycnet.apa.org, cited 3988)  
 http://ei.yale.edu/wp-content/uploads/2014/02/pub62_MayerSalovey2001_EIasstandardintelligence.pdf  
 
+* Artificial intelligence for games (I Millington, J Funge - 2009, cited 788)  
+http://lecturer.ukdw.ac.id/~mahas/dossier/gameng_AIFG.pdf  
+
+
 
