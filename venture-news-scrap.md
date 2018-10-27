@@ -19,3 +19,11 @@ https://www.linkedin.com/in/hisunkim/
 * 퍼셉티브 오토마타  
 http://www.irobotnews.com/news/articleView.html?idxno=15191  
 2014년 설립된 퍼셉티브 오토마타는 비전 센서와 정신물리학(Psychophysics)을 기반으로 인간 행동을 예측하는 인공지능 기술을 전문적으로 연구하는 업체  
+
+* 알라미  
+https://medium.com/delightroom/%EC%95%8C%EB%9D%BC%EB%AF%B8-%EA%B7%B8%EA%B2%8C-%EB%AD%90%ED%95%98%EB%8A%94-%EC%95%B1%EC%9D%B8%EB%8D%B0-c36d4f7985e  
+https://brunch.co.kr/@dan-kim/6  
+https://platum.kr/archives/108292  
+
+* 
+
