@@ -25,5 +25,9 @@ https://medium.com/delightroom/%EC%95%8C%EB%9D%BC%EB%AF%B8-%EA%B7%B8%EA%B2%8C-%E
 https://brunch.co.kr/@dan-kim/6  
 https://platum.kr/archives/108292  
 
-* 
+* 네오사피엔스  
+https://www.bloter.net/archives/322118  
 
+
+* acryl  아크릴  
+https://www.iacryl.com/acryl/sub/story.php  
