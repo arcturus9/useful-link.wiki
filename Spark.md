@@ -1,4 +1,4 @@
-* Spark관련 좋은 Github  
+* Spark 예제 Github  
 https://github.com/abulbasar/pyspark-examples  
 https://github.com/wikibook/spark2nd  
 
