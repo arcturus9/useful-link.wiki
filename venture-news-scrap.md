@@ -31,3 +31,9 @@ https://www.bloter.net/archives/322118
 
 * acryl  아크릴  
 https://www.iacryl.com/acryl/sub/story.php  
+
+* 멘탈케어 스타트업 ‘아토머스’, 올해 기관 4곳에서 투자 유치  
+https://platum.kr/archives/109244    
+
+*  온라인 스터디 중개 플랫폼 ‘스터디파이’, 12억원 투자 유치  
+http://www.bloter.net/archives/322514  
