@@ -37,3 +37,6 @@ https://platum.kr/archives/109244
 
 *  온라인 스터디 중개 플랫폼 ‘스터디파이’, 12억원 투자 유치  
 http://www.bloter.net/archives/322514  
+
+* 매출/투자금 비율, 메일침프
+https://happist.com/555011/%EC%9D%B4%EB%A9%94%EC%9D%BC%EB%A7%88%EC%BC%80%ED%8C%85-%EB%A9%94%EC%9D%BC%EC%B9%A8%ED%94%84mailchimp%EB%A1%9C-%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0-%EB%B3%B4%EB%82%B4%EB%8A%94-%EB%B0%A9%EB%B2%95/  
