@@ -46,3 +46,8 @@ https://happist.com/555011/%EC%9D%B4%EB%A9%94%EC%9D%BC%EB%A7%88%EC%BC%80%ED%8C%8
 
 * 서울대 차상균 교수 TIM(transaction in memory)  
 http://weekly.chosun.com/client/news/viw.asp?ctcd=C01&nNewsNumb=002400100016  
+
+* [헬스케어 스타트업 CEO열전]④ 최재규 BBB 대표 “헬스케어 분야 아이폰 만들겠다"  
+http://www.sisapress.com/journal/article/149093  
+헬스케어 스타트업 비비비, 165억 투자 유치  
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20181031145027&type=det&re=zdk  
