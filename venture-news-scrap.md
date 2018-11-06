@@ -51,3 +51,25 @@ http://weekly.chosun.com/client/news/viw.asp?ctcd=C01&nNewsNumb=002400100016
 http://www.sisapress.com/journal/article/149093  
 헬스케어 스타트업 비비비, 165억 투자 유치  
 http://www.zdnet.co.kr/news/news_view.asp?artice_id=20181031145027&type=det&re=zdk  
+
+* 네이버·카카오에 엑싯 성공한 스타트업 비결은?   
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20181102181501  
+
+* 뱅크샐러드, ‘140억 규모’ 시리즈B 투자 유치  
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20181030101034  
+레이니스트는 전통 금융자산과 실물자산은 물론, P2P투자와 암호화폐까지 관리하는 '차세대 종합 자산관리 플랫폼'으로 발돋움할 예정이다. 또 정부의 데이터 경제 활성화 정책에 따른 ‘마이데이터’ 시범사업의 금융분야 주관사로 선정돼, 서비스 강화에 박차를 가하고 있는 중이다  
+
+* 송금의 왕에서 결제의 왕으로...토스 ‘확장일로’  
+http://www.econovill.com/news/articleView.html?idxno=349576  
+
+* 글로벌 AI 대학 순위 '카이스트 35위...中 칭화대 13위'  
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20180308082421
+
+* 배민, '치킨' 타이핑 시 치킨 등장하는 서체 개발  
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20181031103635  
+
+* 구글, 공익 추구 'AI 프로젝트' 발표..280억원 쏜다  
+https://news.v.daum.net/v/20181030110348902  
+
+* 중국 최초 '자율주행 택시' 운행…광저우서 매일 2시간씩  
+http://www.etnews.com/20181102000260  
