@@ -1,0 +1,2 @@
+* HOW POWERFUL ARE GRAPH NEURAL NETWORKS?  
+https://arxiv.org/pdf/1810.00826.pdf  
