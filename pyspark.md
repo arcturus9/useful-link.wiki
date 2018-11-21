@@ -9,3 +9,6 @@ https://www.analyticsvidhya.com/blog/2016/10/using-pyspark-to-perform-transforma
 
 * Complete Guide on DataFrame Operations in PySpark  
 https://www.analyticsvidhya.com/blog/2016/10/spark-dataframe-and-operations/  
+
+* PySpark  
+https://www.tutorialspoint.com/pyspark/pyspark_rdd.htm  
