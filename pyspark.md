@@ -12,3 +12,7 @@ https://www.analyticsvidhya.com/blog/2016/10/spark-dataframe-and-operations/
 
 * PySpark  
 https://www.tutorialspoint.com/pyspark/pyspark_rdd.htm  
+
+* Learning PySpark (in Packthub)  
+https://github.com/drabastomek/learningPySpark   
+
