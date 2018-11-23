@@ -25,5 +25,6 @@ https://www.bloomberg.com/news/articles/2018-10-09/the-big-problem-with-machine-
   “They’re coming with a mindset that we’re going to conquer the world with big data,” Koulajian says. In finance, though, the market regime is not static, and markets aren’t closed systems like a chess game. “You can have one little pin drop that can basically make you lose over 20 years of returns,” he says.  
 “My dog can recognize faces,” he says. “My teenage daughter speaks three languages. I would not entrust my savings to either of them.”  
 
-
-
+* Does artificial intelligence represent the next frontier in hedge fund investing?    
+https://knect365.com/hedge-funds/article/e6dad7d3-6ffb-42cb-8092-be2df0b7fb58/does-artificial-intelligence-represent-the-next-frontier-in-hedge-fund-investing  
+In turn, this will free up managers to hone their investment strategies and build investment solutions that more closely match investors' needs.  
