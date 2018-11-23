@@ -13,6 +13,9 @@ https://www.analyticsvidhya.com/blog/2016/10/spark-dataframe-and-operations/
 * PySpark  
 https://www.tutorialspoint.com/pyspark/pyspark_rdd.htm  
 
+* Install PySpark  
+http://www.insightsbot.com/blog/1bHSyT/apache-spark-installation-guide-on-ubuntu-1604-lts  
+
 * Install PySpark  (from Learning PySpark)  
 https://www.packtpub.com/sites/default/files/downloads/InstallingSpark.pdf  
 
