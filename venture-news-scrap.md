@@ -73,3 +73,6 @@ https://news.v.daum.net/v/20181030110348902
 
 * 중국 최초 '자율주행 택시' 운행…광저우서 매일 2시간씩  
 http://www.etnews.com/20181102000260  
+
+* BankerBay : IB deal Platform  
+https://www.bankerbay.com/static/about-us-deal-origination  
