@@ -70,3 +70,10 @@ $ source .bashrc
 $ sparknotebook
 ```
 
+< Examples >  
+
+* Learning PySpark (in Packthub)  
+https://github.com/drabastomek/learningPySpark   
+
+* Apache Spark DeepLearning Cookbook    
+https://github.com/asherif844/ApacheSparkDeepLearningCookbook  
