@@ -8,4 +8,5 @@ While machine learning and AI are becoming more and more ubiquitous, investing i
 
 * Million Dollar Salaries for AI Researchers? Well, we Quants Have Seen this Movie Before  
 https://blog.goodaudience.com/million-dollar-salaries-for-ai-researchers-well-we-quants-have-seen-this-movie-before-8e7af51f6c63  
-
+* A.I. Researchers Are Making More Than $1 Million, Even at a Nonprofit  
+https://www.nytimes.com/2018/04/19/technology/artificial-intelligence-salaries-openai.html  
