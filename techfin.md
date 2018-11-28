@@ -5,3 +5,7 @@ http://www.thebell.co.kr/free/content/ArticleView.asp?key=2018030901000150100009
 * The Big Problem With Machine Learning Algorithms  
 https://www.bloomberg.com/news/articles/2018-10-09/the-big-problem-with-machine-learning-algorithms?fbclid=IwAR2ZpGTeY_1sz1gBZ0bUDYLslpSWQQZrt8d78y4zHID8GJfjAxaAtkwVc5I  
 While machine learning and AI are becoming more and more ubiquitous, investing is still a challenging area to apply such techniques, López de Prado says. Beating the collective wisdom of the crowds is much more difficult than recognizing faces or driving cars. “My dog can recognize faces,” he says. “My teenage daughter speaks three languages. I would not entrust my savings to either of them.”  
+
+* Million Dollar Salaries for AI Researchers? Well, we Quants Have Seen this Movie Before  
+https://blog.goodaudience.com/million-dollar-salaries-for-ai-researchers-well-we-quants-have-seen-this-movie-before-8e7af51f6c63  
+
