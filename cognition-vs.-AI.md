@@ -10,6 +10,8 @@ https://www.quora.com/What-is-the-major-difference-between-Cognitive-Computing-a
 
 * Cognition  
 https://en.wikipedia.org/wiki/Cognition  
+* On the Soul (by Aristotle)  
+https://en.wikipedia.org/wiki/On_the_Soul  
 
 * Cognitive Capacity and Cognitive Load  
 https://sites.educ.ualberta.ca/staff/olenka.bilash/Best%20of%20Bilash/cognitive%20capacity.html  
