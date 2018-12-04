@@ -1,0 +1,13 @@
+* 3. 주식 데이터를 PostgreSQL에 저장하기 (대신Creon)
+http://excelsior-cjh.tistory.com/106?category=975542  
+http://money2.creontrade.com/e5/mboard/ptype_basic/plusPDS/DW_Basic_List.aspx?boardseq=299&m=9505&p=8833&v=8639  
+
+* 파이썬에서 DB 연결하기 - SQL 사용하기  
+http://kkokkilkon.tistory.com/152  
+
+* 한눈에 살펴보는 PostgreSQL  
+https://d2.naver.com/helloworld/227936  
+
+* postgresql 접속하기  
+http://freeprog.tistory.com/100  
+
