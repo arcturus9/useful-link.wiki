@@ -8,3 +8,11 @@ This research suggests that people have discernible preferences for different po
   
 We refer to this phenomenon as ‘partisan nudge bias’. Partisan nudge bias can be thought of as an instance of attribute substitution29,30, where individuals evaluate the acceptability of a policy nudge by instead assessing how they feel about the associated policy objective or policy sponsor.  
 
+
+
+* Generalization guides human exploration in vast decision spaces(2018-11-12)    
+https://www.nature.com/articles/s41562-018-0467-4  
+
+
+* Experience with anonymous interactions reduces intuitive cooperation(2018-10-22)    
+https://www.nature.com/articles/s41562-018-0454-9  
