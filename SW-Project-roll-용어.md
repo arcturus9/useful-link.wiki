@@ -1,5 +1,5 @@
 
-* DA(Data Architecture)와 DBA(Database Administrator)의 차이점 
+* DA(Data Architecture)와 DBA(Database Administrator)의 차이점   
 http://dnrdl2001.tistory.com/1  
 
 
