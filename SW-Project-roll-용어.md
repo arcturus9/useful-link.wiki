@@ -14,6 +14,7 @@ Global Architect (GA) [Optional] 일반적인 프로젝트 팀 구조에서는 �
 
 출처: http://bcho.tistory.com/668 [조대협의 블로그]
 -----------------------------  
+
 http://blog.b2en.com/173  
 http://turtledaddy.tistory.com/79  
 
@@ -36,7 +37,9 @@ DA : 데이터 표준 관리, 데이터 구조 관리, 데이터 품질 관리 �
 DBA(data base administrator) : DBA의 가장 큰 역할은 안정적인 서비스 운영을 위한 데이터베이스 관리  
 SE(System Engineer): 네트워크에 사용되는 제품을 만드는 개발자와 이를 실제로 설치하고 환경을 만들어주는 엔지니어  
 QA(Quality Assurance) : 기업 제품의 각종 품질을 검사하고 관리하는 업무, 소프트웨어 최종 출시에 앞서 버그 및 오류 테스트를 통한 품질 보증  
+
 -----------------------------  
+
 AA -> 프레임워크, 공통설계자  
 TA -> 네트워크 구성 (이중화 등) 및 OS 설치 WEB, WAS, DB 설치  
 unix, linux, shell 능수능란 해야 TA 메인이 가능  
@@ -45,6 +48,7 @@ QA -> 품질관리. 쉽게 말해 소스가 표준에 맞게 코딩됐는지 검
 SE -> TA 보다 작은 개념인데 회사마다 조금씩 범위는 다름, 네트워크+OS 이기도 하고 OS+WAS   
 DBA -> DB 운영자  
 DA -> DB 설계자, 마이그레이션 주관    
+
 -----------------------------  
 
 AA : Application Architecture  
@@ -53,6 +57,7 @@ PMO의 O는 Office
 QA : 품질관리( Quality assurance ). 주로 프로그램이나 문서의 검수를 합니다. 대부분 로직이나 내용보다는 룰( 규정 )을 지켰는지 봅니다. 초급 수준은 개발자보다 높지만 경력이 쌓여도 대우가 크게 개선되지 않죠.
 
 -----------------------------  
+
 https://okky.kr/article/174330   (2011년)  
 AA, DA, TA, SA : XXX 설계자. (Application architecture, Data architecture, Technical Architecture, Software architecture.) DA의 경우 DBA관련으로 커리어 패쓰가 조금 다르지만 그 외엔 대부분 경력과 실력이 있는 개발자입니다. 특히 TA, SA의 경우 단가 맞춰주기 위해 만든 눈가리고 아웅하는 용도입니다. 공통 모듈이나 프레임워크, 3rd party solution 연계등의 일을 설계단계에서부터 하거나 문제가 있을 때 해결하는 일을 합니다. 은행권에서1300~1800정도의 대우를 받습니다.( 컨설팅보다 낮습니다. ) 
 컨설팅은 다 아실테니 skip...
