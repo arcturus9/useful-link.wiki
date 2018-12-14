@@ -3,6 +3,9 @@
 http://dnrdl2001.tistory.com/1  
 
 
+* DBA 직업군의 질이 떨어지고 있다  
+http://linux.systemv.pe.kr/dba-%EC%A7%81%EC%97%85%EA%B5%B0%EC%9D%98-%EC%A7%88%EC%9D%B4-%EB%96%A8%EC%96%B4%EC%A7%80%EA%B3%A0-%EC%9E%88%EB%8B%A4/  
+
 -----------------------------  
 
 http://bcho.tistory.com/668  
