@@ -18,10 +18,10 @@ Global Architect (GA) [Optional] 일반적인 프로젝트 팀 구조에서는 �
 http://blog.b2en.com/173  
 http://turtledaddy.tistory.com/79  
 
-Enterprise Architect (EA)
-Solution Architect (SA)
-Technical Architect (TA) - Infra Architect  
-Application Architect (AA)  
+Enterprise Architect (EA)  
+Solution Architect (SA)  
+Technical Architect (TA) - Infra Architect    
+Application Architect (AA)   
 Data Architect (DA)  
 Business Architect (BA)  
 -----------------------------  
