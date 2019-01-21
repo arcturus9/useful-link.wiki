@@ -17,8 +17,10 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.8262&rep=rep1&type=p
 
 * Mesa   
 https://github.com/projectmesa/mesa  
+https://mesa.readthedocs.io/en/master/tutorials/intro_tutorial.html  
 
 * AB-CE (abcEconomics the Agent-Based Computational Economy)    
 https://github.com/AB-CE/abce  
 
-
+* pyabm  
+https://github.com/azvoleff/pyabm  
