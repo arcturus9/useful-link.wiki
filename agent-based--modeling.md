@@ -13,3 +13,12 @@ http://www2.econ.iastate.edu/tesfatsi/ACEHistoricalSurvey.SHCheng2011.pdf
 * Agent-based modeling: A new approach for theory building in social psychology(ER Smith, FR Conrey - Personality and social psychology …, 2007, cited 305)  
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.93.8262&rep=rep1&type=pdf  
 
+
+
+* Mesa   
+https://github.com/projectmesa/mesa  
+
+* AB-CE (abcEconomics the Agent-Based Computational Economy)    
+https://github.com/AB-CE/abce  
+
+
