@@ -24,3 +24,10 @@ https://github.com/AB-CE/abce
 
 * pyabm  
 https://github.com/azvoleff/pyabm  
+
+* WorldBuilding  &  Agents-In-Conflict  
+https://github.com/dmasad  
+
+
+
+
