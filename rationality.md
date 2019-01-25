@@ -10,3 +10,16 @@ https://www.quora.com/What-is-the-difference-between-rationality-and-reason-Do-r
 
 * 비합리적에 대한 브런치글  
 https://brunch.co.kr/@peterpancomplex/51  
+
+
+
+* rationality-historicist  
+https://plato.stanford.edu/entries/rationality-historicist/  
+
+* A BRIEF HISTORY OF RATIONALITY: REASON, REASONABLENESS, RATIONALITY, AND REASONS  
+http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-60452018000400501  
+
+* The History of Rationality: From Moral Philosophy to Artificial Intelligence  
+https://iasext.wesleyan.edu/regprod/!wesmaps_page.html?stuid=&crse=013611&term=1131  
+
+
