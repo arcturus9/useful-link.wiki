@@ -28,3 +28,15 @@ https://www.bloomberg.com/news/articles/2018-10-09/the-big-problem-with-machine-
 * Does artificial intelligence represent the next frontier in hedge fund investing?    
 https://knect365.com/hedge-funds/article/e6dad7d3-6ffb-42cb-8092-be2df0b7fb58/does-artificial-intelligence-represent-the-next-frontier-in-hedge-fund-investing  
 In turn, this will free up managers to hone their investment strategies and build investment solutions that more closely match investors' needs.  
+
+
+* jpmorgans-new-guide-to-machine-learning-in-algorithmic-trading  
+https://news.efinancialcareers.com/nl-en/329751/jpmorgans-new-guide-to-machine-learning-in-algorithmic-trading  
+
+* machine-learning-and-big-data-j-p-morgan  
+https://news.efinancialcareers.com/uk-en/285249/machine-learning-and-big-data-j-p-morgan  
+
+
+
+
+
