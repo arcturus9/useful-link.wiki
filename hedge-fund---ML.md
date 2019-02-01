@@ -38,5 +38,24 @@ https://news.efinancialcareers.com/uk-en/285249/machine-learning-and-big-data-j-
 
 
 
+* RANKED: The 10 biggest hedge funds in the US(2017)  
+https://www.businessinsider.com/ranked-the-10-biggest-hedge-funds-in-the-us-2018-5#4-jpmorgan-asset-management-477-billion-aum-7  
+https://www.businessinsider.com/here-are-the-11-top-dogss-of-the-hedge-fund-industry-2017-6#1-bridgewater-associates-1222-billion-11  
+https://www.businessinsider.com/ranked-the-10-biggest-hedge-funds-in-the-us-2018-5#1-bridgewater-associates-12470-billion-aum-10  
+https://www.businessinsider.com/the-top-10-hedge-funds-of-2011-2011-5#2-jp-morgan-asset-management-new-york-ny-2  
+https://www.businessinsider.com/the-biggest-hedge-funds-in-the-us-2010-10  
 
+*World’s largest hedge fund to replace managers with artificial intelligence  
+https://www.theguardian.com/technology/2016/dec/22/bridgewater-associates-ai-artificial-intelligence-management  
 
+* AI Hedge Fund: Bridgewater Using AI to Increase Profits and Productivity  
+https://iknowfirst.com/rsar-ai-hedge-fund-bridgewater-using-ai-to-increase-profits-and-productivity  
+
+* Bridgewater Clarifies Its Artificial Intelligence Strategy  
+https://www.valuewalk.com/2015/03/bridgewater-artificial-intelligence-2/  
+
+* Billionaire Ray Dalio: A.I. is widening the wealth gap, ‘national emergency should be declared’  
+https://www.cnbc.com/2018/07/06/bridgewaters-dalio-posts-on-ai-wealth-gap-capitalism-on-facebook.html  
+
+* Billionaire Ray Dalio: A.I. is widening the wealth gap, ‘national emergency should be declared’   
+https://techcrunch.com/2017/09/30/artificial-intelligence-is-about-the-people-not-the-machines/  
