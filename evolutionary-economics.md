@@ -17,3 +17,18 @@ https://sci-hub.tw/10.1038/s41598-017-06574-5
 
 * Cultural evolutionary theory: How culture evolves and why it matters (N Creanza, O Kolodny, MW Feldman, Proceedings of the National Academy of Sciences  2017, cited 17) 
 http://www.pnas.org/content/pnas/early/2017/07/19/1620732114.full.pdf  
+
+
+
+
+
+* Evolutionary economics  
+https://en.wikipedia.org/wiki/Evolutionary_economics  
+ Galor, Oded; Özak, Ömer (2016). "The Agricultural Origins of Time Preference". American Economic Review. 106 (10): 3064–3103.  
+ Galor, Oded; Savitskiy, Viacheslav (2018). "Climate Roots of Loss Aversion". NBER Working Paper No. 25273, National Bureau of Economic Research.  
+
+* What is Evolutionary Economics?  
+https://medium.com/@brendanmarkeytowler/what-is-evolutionary-economics-ce1dc62b74c4  
+
+* new economic foundations for new economy  
+http://evonomics.com/  
