@@ -1,3 +1,24 @@
+```
+[컨테이너 실행]
+docker version
+docker ps # get container ID
+docker stop ${TENSORFLOW_CONTAINER_ID}
+docker ps -a # show all containers
+
+
+
+docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
+docker run ubuntu:16.04
+docker run -d -p 8888:8888 -p 6006:6006 teamlab/pydata-tensorflow:0.1
+
+
+
+
+```
+
+
+
+
 
 * 초보를 위한 도커 안내서 - 도커란 무엇인가?  
 https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html  
@@ -6,6 +27,19 @@ https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html
 초보를 위한 도커 안내서 - 이미지 만들고 배포하기   
 https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html  
 
+
+* docker에서 파일 복사  
+https://www.leafcats.com/163   
+
+
+
+
+
+
+
+
+* jupyter로 실행되는 instance에 대해서 cpu limit 설정하려면 docker로 하라는 조언  
+https://groups.google.com/forum/#!topic/jupyter/ZofSrwjlXOw  
 
 * docker-jupyterhub 깔았네요  
 https://www.clien.net/service/board/cm_nas/10588342  
