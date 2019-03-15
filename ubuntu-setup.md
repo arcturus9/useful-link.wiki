@@ -9,3 +9,13 @@ https://kanteloper-sourcecloud.tistory.com/entry/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC
 * swap 용량 늘이는 방법  
 https://klero.tistory.com/entry/%EB%A6%AC%EB%88%85%EC%8A%A4-swap-%EC%9A%A9%EB%9F%89-%EB%8A%98%EC%9D%B4%EB%8A%94-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%A0%9C%EA%B1%B0%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95  
 
+
+* jupyter 원격 세팅  
+https://m.blog.naver.com/PostView.nhn?blogId=ryu_0108&logNo=221198479418&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
+
+
+* 도커(Docker)를 이용하여 텐서플로우(Tensorflow) GPU 버전 설치하기 - Ubuntu 16.04(Titan XP)   
+https://devyurim.github.io/python/tensorflow/development%20enviroment/docker/2018/05/25/tensorflow-3.html   
+* Docker를 이용하여 python 과 tensorflow 학습을 위한 환경구성하기  
+https://medium.com/@jinhee_jang/docker%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-python-%EA%B3%BC-tensorflow-%ED%95%99%EC%8A%B5%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-d93fbc99e154  
+
