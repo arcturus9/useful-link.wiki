@@ -28,6 +28,10 @@ https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html
 https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html  
 
 
+* anaconda3 도커에서 설치하고 사용하기   
+https://www.slipp.net/wiki/pages/viewpage.action?pageId=26640967  
+
+
 * docker에서 파일 복사  
 https://www.leafcats.com/163   
 
