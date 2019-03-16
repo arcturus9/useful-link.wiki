@@ -25,10 +25,23 @@ docker run -i -t continuumio/anaconda3 /bin/bash
 https://hub.docker.com/r/continuumio/anaconda3  
 docker pull continuumio/anaconda3    
 docker run -i -t continuumio/anaconda3 /bin/bash    
+ 
+
+[ 도커 기본 개념 및 설치 등]  
+* 초보를 위한 도커 안내서 - 도커란 무엇인가?    
+https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html    
+초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기    
+https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html    
+초보를 위한 도커 안내서 - 이미지 만들고 배포하기     
+https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html    
+  
   
   
 [도커와 아나콘다]  
-v
+
+* anaconda3 도커에서 설치하고 사용하기     
+https://www.slipp.net/wiki/pages/viewpage.action?pageId=26640967    
+
 * Getting started with Anaconda & Docker    
 https://medium.com/@patrickmichelberger/getting-started-with-anaconda-docker-b50a2c482139     
 
@@ -79,8 +92,10 @@ ID=1000 jupyter/scipy-notebook start-notebook.sh --NotebookApp.password='sha1:pa
 * 도커 허브 로그인 상태 확인    
 https://zetawiki.com/wiki/%EB%8F%84%EC%BB%A4_%ED%97%88%EB%B8%8C_%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%83%81%ED%83%9C_%ED%99%95%E  C%9D%B8  
   
+* docker 로그인    
+https://zetawiki.com/wiki/%EB%8F%84%EC%BB%A4_%ED%97%88%EB%B8%8C_%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%83%81%ED%83%9C_%ED%99%95%E  C%9D%B8    
   
-  
+
 [로컬 PC 브라우저와 연동]  
 * docker에서 실행한 Jupyter를 PC 브라우저와 연동하기    
 https://yahwang.github.io/posts/41    
@@ -91,14 +106,21 @@ https://yahwang.github.io/posts/41
 https://m.blog.naver.com/PostView.nhn?blogId=complusblog&logNo=220994619068&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
 sudo docker run -it --cpus=".5" ubuntu /bin/bash   # 50%만 쓰도록 제한v
 sudo docker run -it --cpu-period="100000" --cpu-quota="5000" ubuntu /bin/bash  # Docker 1.12이하 버젼에서는 여기처럼 제한함v
+
 * Spqwners + cpu limit v
 https://jupyterhub.readthedocs.io/en/0.7.0/spawners.html#examples  
+
 * jupyterhub  
 https://jupyterhub.readthedocs.io/en/0.7.0/howitworks.html    
 https://jupyterhub.readthedocs.io/en/0.7.0/getting-started.html    
-  
+
+* jupyter로 실행되는 instance에 대해서 cpu limit 설정하려면 docker로 하라는 조언    
+https://groups.google.com/forum/#!topic/jupyter/ZofSrwjlXOw      
   
 [도커와 로컬 사이 복사]  
+* docker에서 파일 복사    
+https://www.leafcats.com/163     
+
 * docker cp - 호스트 컨테이너 사이 파일 복사  
 https://www.leafcats.com/163  
 https://riptutorial.com/ko/docker/example/6587/%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%97%90%EC%84%9C-%ED%8C%8C%EC%9D%BC-v%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0
@@ -107,37 +129,18 @@ https://shy-blg.tistory.com/entry/Docker%EB%8F%84%EC%BB%A4-%EC%BB%A8%ED%85%8C%EC
   
 [도커이용한 Tensorflow]    
 http://hyuksong-korean.blogspot.com/2017/11/jupyter-notebook-docker.htmlv
-```  
 
 
 
 
+  
+  
 
-* 초보를 위한 도커 안내서 - 도커란 무엇인가?    
-https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html    
-초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기    
-https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html    
-초보를 위한 도커 안내서 - 이미지 만들고 배포하기     
-https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html    
-  
-  
-* anaconda3 도커에서 설치하고 사용하기     
-https://www.slipp.net/wiki/pages/viewpage.action?pageId=26640967    
-  
-  
-* docker에서 파일 복사    
-https://www.leafcats.com/163     
-  
-* docker 로그인    
-https://zetawiki.com/wiki/%EB%8F%84%EC%BB%A4_%ED%97%88%EB%B8%8C_%EB%A1%9C%EA%B7%B8%EC%9D%B8_%EC%83%81%ED%83%9C_%ED%99%95%E  C%9D%B8  
   
 
   
 
 
-
-* jupyter로 실행되는 instance에 대해서 cpu limit 설정하려면 docker로 하라는 조언    
-https://groups.google.com/forum/#!topic/jupyter/ZofSrwjlXOw    
   
 * docker-jupyterhub 깔았네요    
 https://www.clien.net/service/board/cm_nas/10588342    
