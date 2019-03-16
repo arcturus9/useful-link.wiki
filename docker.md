@@ -28,6 +28,9 @@ docker run -i -t continuumio/anaconda3 /bin/bash
  
 
 [ 도커 기본 개념 및 설치 등]  
+* 도커(Docker) 튜토리얼 : 깐 김에 배포까지  
+https://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/   
+
 * 초보를 위한 도커 안내서 - 도커란 무엇인가?    
 https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html    
 초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기    
@@ -36,6 +39,19 @@ https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html
 https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html    
   
   
+[도커 파일 생성]  
+* [Docker] Dockerfile 개요 및 간단한 작성법 가이드   
+http://blog.naver.com/PostView.nhn?blogId=alice_k106&logNo=220646382977&parentCategoryNo=7&categoryNo=&viewDate=&isShowPopularPosts=true&from=search  
+in dockerfile 
+```
+FROM ubuntu:16.04
+RUN mkdir /testdir
+RUN echo "hello!"
+ADD test.txt /
+```
+docker build -t fromtest:0.0
+docker build -t runtest:0.0
+docker run -it --name runtest runtest:0.0
   
 [도커와 아나콘다]  
 
