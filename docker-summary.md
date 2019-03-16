@@ -47,3 +47,16 @@ c.NotebookApp.password = 'sha1:f98fjdkslffjlkdsjflsdjfldsjflsdf'
 
 
 ```
+
+(1) 도커 설치 했는데, 사용자 변경이 안될경우
+sudo chmod 666 (or 777) {path/filename.aa}
+
+
+<<< 도커 cup제한 설정 >>>
+https://github.com/arcturus9/useful-link/wiki/docker-summary
+```
+#  docker run --name cpuset2 --cpuset-cpus=0,1 -it ubuntu /bin/bash
+컨테이너가 사용할 cpu core 갯수를 할당 할 수 있다.
+--cpuset-cpus=0 : 0번째 cpu 하나를 할당한다.
+--cpuset-cpus=0,1 : 0, 1번째 cpu를 할당한다.
+```
