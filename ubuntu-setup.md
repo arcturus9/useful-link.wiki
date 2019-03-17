@@ -35,3 +35,6 @@ https://brunch.co.kr/@calmglow/6
 
 * 우분투 /tmp 디렉토리 보안  
 https://webdir.tistory.com/203  
+
+* VNC와 RDP (차이 설명 좋음)  
+https://selfish-developer.com/entry/VNC%EC%99%80-RDP  
