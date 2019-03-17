@@ -33,4 +33,5 @@ https://blankspace-dev.tistory.com/226
 * 우분투 18.04 설치 후 꼭 해야할 것들  
 https://brunch.co.kr/@calmglow/6  
 
-
+* 우분투 /tmp 디렉토리 보안  
+https://webdir.tistory.com/203  
