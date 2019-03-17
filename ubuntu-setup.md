@@ -19,3 +19,18 @@ https://devyurim.github.io/python/tensorflow/development%20enviroment/docker/201
 * Docker를 이용하여 python 과 tensorflow 학습을 위한 환경구성하기  
 https://medium.com/@jinhee_jang/docker%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-python-%EA%B3%BC-tensorflow-%ED%95%99%EC%8A%B5%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%99%98%EA%B2%BD%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-d93fbc99e154  
 
+* 우분투끼리 원격 데스크탑 (Remmina 프로그램)  
+https://askubuntu.com/questions/698669/setup-remmina-for-remote-desktop-connection  
+https://extrememanual.net/9897  
+https://www.hahwul.com/2016/11/debian-remmina-sshrdpvnc-client-remmina.html  
+
+* PC 온도 확인   
+http://www.itworld.co.kr/howto/108235   
+
+* 우분투 작업공간 4개로 설정  
+https://blankspace-dev.tistory.com/226  
+
+* 우분투 18.04 설치 후 꼭 해야할 것들  
+https://brunch.co.kr/@calmglow/6  
+
+
