@@ -129,7 +129,10 @@ https://zetawiki.com/wiki/%EB%8F%84%EC%BB%A4_%ED%97%88%EB%B8%8C_%EB%A1%9C%EA%B7%
 https://yahwang.github.io/posts/41    
   
   
-[CPU 제한]    
+[CPU, 메모리 제한]    
+* 컨테이너의 cpu와 메모리 제한 - Joinc  
+https://www.joinc.co.kr/w/man/12/docker/limits  
+
 * 도커, 컨테이너 자원의 제한, 쿼터 설정하기 (cpu등)  
 https://m.blog.naver.com/PostView.nhn?blogId=complusblog&logNo=220994619068&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
 sudo docker run -it --cpus=".5" ubuntu /bin/bash   # 50%만 쓰도록 제한v
