@@ -3,6 +3,9 @@ https://algorithmxlab.com/blog/2018/10/10/the-big-problems-with-machine-learning
 “Machine learning algorithms will always identify a pattern, even if there is none. In other words, the algorithms can view flukes as patterns and hence are likely to identify false strategies.  
 It takes a deep knowledge of the markets to apply machine learning successfully to financial series,” said López de Prado.   
 
+* Data Scientist for Hedge Fund (GQR Global Markets) 21 Aug     
+https://www.glassdoor.com/job-listing/data-scientist-for-hedge-fund-gqr-global-markets-JV_IC1132348_KO0,29_KE30,48.htm?jl=2796302410&ctt=1553158051108  
+
 * How A.I. Traders Will Dominate Hedge Fund Industry | Marshall Chang (Youtube, 2018. 10. 5)    
 https://www.youtube.com/watch?v=lzaBbQKUtAA   
 Humane Define Problem, when AI Solve Problem  
