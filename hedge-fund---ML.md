@@ -2,6 +2,10 @@
 Hedge funds are using AI and machine learning for investment decisions, but only a quarter are using it for trade execution.  
 https://www.thetradenews.com/half-hedge-funds-now-using-ai-technology/  
 Fifty-eight percent of hedge funds are now claiming it has been used for more than three years.   
+...  
+The survey concludes that most of the hedge fund managers BarclayHedge spoke with about AI technology are using the advanced algorithms and human judgement to deliver the smarter investment decisions.   
+“The hedge fund pros we surveyed are not turning everything over to algorithms,” Waksman added. “Instead, they’re using them to formulate investment ideas and build portfolios informed by data analysis that the human brain could never hope to accomplish.”  
+
 
 * Does artificial intelligence represent the next frontier in hedge fund investing?    (2018. 8. 31)  
 https://knect365.com/hedge-funds/article/e6dad7d3-6ffb-42cb-8092-be2df0b7fb58/does-artificial-intelligence-represent-the-next-frontier-in-hedge-fund-investing  
