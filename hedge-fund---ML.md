@@ -3,6 +3,10 @@ https://algorithmxlab.com/blog/2018/10/10/the-big-problems-with-machine-learning
 “Machine learning algorithms will always identify a pattern, even if there is none. In other words, the algorithms can view flukes as patterns and hence are likely to identify false strategies.  
 It takes a deep knowledge of the markets to apply machine learning successfully to financial series,” said López de Prado.   
 
+* How A.I. Traders Will Dominate Hedge Fund Industry | Marshall Chang (Youtube, 2018. 10. 5)    
+https://www.youtube.com/watch?v=lzaBbQKUtAA   
+Humane Define Problem, when AI Solve Problem  
+
 * More than half of hedge funds now using AI technology (July 19, 2018)    
 Hedge funds are using AI and machine learning for investment decisions, but only a quarter are using it for trade execution.  
 https://www.thetradenews.com/half-hedge-funds-now-using-ai-technology/  
