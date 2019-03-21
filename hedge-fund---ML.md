@@ -1,3 +1,8 @@
+
+* Does artificial intelligence represent the next frontier in hedge fund investing?    (2018. 8. 31)  
+https://knect365.com/hedge-funds/article/e6dad7d3-6ffb-42cb-8092-be2df0b7fb58/does-artificial-intelligence-represent-the-next-frontier-in-hedge-fund-investing  
+
+
 * More Hedge Funds Using AI, Machine Learning (Institutional investor, 2018. 6. 19)  
 https://www.institutionalinvestor.com/article/b194hm1kjbvd37/More-Hedge-Funds-Using-AI-Machine-Learning  
 
