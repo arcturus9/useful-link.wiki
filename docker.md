@@ -203,3 +203,12 @@ https://gist.github.com/zonca/08c413a37401bdc9d2a7f65a7af44462
 추가 설치 예제: 
 http://jupyterhub.readthedocs.io/en/latest/config-examples.html#
 ```
+
+
+* /var DISK full! case   
+ --> 
+https://forums.docker.com/t/some-way-to-clean-up-identify-contents-of-var-lib-docker-overlay/30604/13  
+sudo -h --max-depth=1 /var/lib/docker  
+docker volume prune -f  
+docker system prune -a -f  
+
