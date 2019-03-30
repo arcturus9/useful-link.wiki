@@ -208,11 +208,23 @@ http://jupyterhub.readthedocs.io/en/latest/config-examples.html#
 * /var DISK full! case   
  --> 
 https://forums.docker.com/t/some-way-to-clean-up-identify-contents-of-var-lib-docker-overlay/30604/13  
-https://stackoverflow.com/questions/46672001/is-it-safe-to-clean-docker-overlay2  
 https://github.com/moby/moby/issues/33775  
 sudo -h --max-depth=1 /var/lib/docker  
 docker volume prune -f  
 docker system prune -a -f  
+
+https://stackoverflow.com/questions/46672001/is-it-safe-to-clean-docker-overlay2  
+```
+/# sudo su
+/# service docker stop
+/# cd /var/lib/docker
+/var/lib/docker# rm -rf *
+/# service docker start
+/var/lib/docker# df
+...
+/dev/xvda1      51467016 8086924  41183892  17% /
+...
+```
 
 * Remove all docker Containers     
 docker stop $(docker ps -a -q)  
