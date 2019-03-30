@@ -214,3 +214,7 @@ sudo -h --max-depth=1 /var/lib/docker
 docker volume prune -f  
 docker system prune -a -f  
 
+* Remove All Dockers   
+docker stop $(docker ps -a -q)  
+docker rm $(docker ps -a -q)  
+https://coderwall.com/p/ewk0mq/stop-remove-all-docker-containers  
