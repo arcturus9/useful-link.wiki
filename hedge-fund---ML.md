@@ -27,8 +27,15 @@ Just over a quarter use automation to execute trades.
 Well over half have used AI for three or more years, and a third have used the technology for five-plus years.
 ```
 
+* AI, the future of investment management?  
+https://www.asiaasset.com/aam/2018-07/201807-ai.aspx  
+Tang Xiaodong, former chief executive officer of ChinaAMC, noted that AI does not suffer from the same behavioural issues that investors do. Eric Chang, senior director of Microsoft Research Asia, said the practically unlimited memory of machines give them an edge over humans in solving many problems.  
+  Another important point to note in looking at AI is that it is not a race between humans and machines, it is going to be a collaboration. That said, we need to match and stay ahead of the pace of change to meet client expectations. We want the smartest machines working for us, and our best chance of building them faster is to work with the best in AI.  
 
+  So what can investment professionals today take from all this?  
 
+  Investors will enjoy the benefit of AI-powered “assisted investing” much like drivers today enjoy “assisted driving” on the road to the moment when self-driving cars can be trusted. This may be an oversimplification, but I believe portfolio managers will have longer careers than analysts, and investors in liquid markets will enjoy the benefits of AI sooner.  
+  And obviously, the more we improve our investment skills, the harder it will be and the longer it will take for machines to catch us. As Li Hongyu, senior director at ZhongAn Technology, said at the conference: “Your destiny is in your hands.  
 
 * The Big Problems with Machine Learning Algorithms in Finance
 https://algorithmxlab.com/blog/2018/10/10/the-big-problems-with-machine-learning-algorithms-in-finance/  
