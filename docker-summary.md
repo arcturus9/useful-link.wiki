@@ -48,6 +48,12 @@ c.NotebookApp.password = 'sha1:f98fjdkslffjlkdsjflsdjfldsjflsdf'
 
 ```
 
+
+(1~5)과정을 Docker파일에 저장후 해당 폴더에서 빌드 실행 하면 jupyter notebook 바로 올릴 수 있음!
+$ docker build -t app .
+
+
+
 (1) 도커 설치 했는데, 사용자 변경이 안될경우
 sudo chmod 666 (or 777) {path/filename.aa}
 
