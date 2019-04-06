@@ -41,4 +41,7 @@ https://selfish-developer.com/entry/VNC%EC%99%80-RDP
 
 
 * 한글 입력  
-https://androidtest.tistory.com/52
+http://www.kwangsiklee.com/2016/12/%EC%9A%B0%EB%B6%84%ED%88%AC%EC%97%90%EC%84%9C-uim-%ED%95%9C%EA%B8%80%EC%9E%85%EB%A0%A5%EA%B8%B0-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/  
+https://m.blog.naver.com/PostView.nhn?blogId=lotsofstars&logNo=221279830935&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
+ibus로 안되다가 fcitx로 해도 안되어서  
+결국 uim 사용해서 겨우겨우 되었음 ㅠㅠ  
