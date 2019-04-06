@@ -38,3 +38,7 @@ https://webdir.tistory.com/203
 
 * VNC와 RDP (차이 설명 좋음)  
 https://selfish-developer.com/entry/VNC%EC%99%80-RDP  
+
+
+* 한글 입력  
+https://androidtest.tistory.com/52
