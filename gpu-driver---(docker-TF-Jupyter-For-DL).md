@@ -14,6 +14,10 @@ sudo service lightdm restart
 ```
 
 # Setup nvndia-docker/jupyter/ for deep learning   
+
+* Ubuntu 18.04 설치 #2-3 Install Tensorflow with Docker  
+https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/  
+
 * Docker Tensorflow Jupyter Notebook  
 https://jeongchul.tistory.com/534  
 
