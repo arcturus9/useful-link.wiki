@@ -1,3 +1,8 @@
+* A Quick Guide to Using the MySQL APT Repository  
+https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/  
+
+* Ubuntu Logo packages =>  for mysql.h in [/usr/include/ .. ]  
+https://packages.ubuntu.com/search?suite=xenial&arch=i386&searchon=contents&keywords=mysql.h  
 
 * Install MySQL Server on Ubuntu  
 https://support.rackspace.com/how-to/installing-mysql-server-on-ubuntu/  
