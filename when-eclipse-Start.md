@@ -1,4 +1,4 @@
-When Error at Start  
+## When Error at Start  
 
 ### (1) Run/Debug Setting  
  Project -> Properties -> Run/Debug Settings -> New -> C/C++ Application [Select] -> Apply, Close
@@ -8,7 +8,8 @@ When Error at Start
 
 
 
-#### When Eclipse indexing not working  
+
+## When Eclipse indexing not working  
 https://stackoverflow.com/questions/11357009/eclipse-indexing-not-working/29005870  
 To add paths containing code to parse, follow these steps :
 1. Right click on the project
