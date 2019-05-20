@@ -45,6 +45,16 @@ rm -rf /etc/apparmor.d/abstractions/mysql /etc/apparmor.d/cache/usr.sbin.mysqld 
 updatedb
 ```
 
+https://stackoverflow.com/questions/37165586/mysql-installation-ubuntu-server-could-not-open-abstractions-mysql
+```
+rm -rf /etc/apparmor.d/abstractions/mysql 
+rm -rf /etc/apparmor.d/cache/usr.sbin.mysqld 
+
+sudo apt-get remove --purge mysql-server mysql-client mysql-common -y
+sudo apt-get autoremove -y
+sudo apt-get autoclean
+rm -rf /etc/mysql
+```
 
 https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html  
 
