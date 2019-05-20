@@ -48,3 +48,11 @@ $ df -h
 
 출처: https://metdol.tistory.com/entry/우분투에서-램디스크-생성하기 [MatDol]
 
+< 그밖에 참고 싸이트 >  
+https://www.techrepublic.com/article/how-to-use-a-ramdisk-on-linux/  
+
+https://askubuntu.com/questions/152868/how-do-i-make-a-ram-disk
+
+https://extrememanual.net/10608
+
+
