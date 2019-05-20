@@ -25,6 +25,7 @@ https://dev.mysql.com/doc/refman/5.7/en/binary-installation.html
 Completly uninstall mysql:
 
 https://askubuntu.com/questions/172514/how-do-i-uninstall-mysql/939548
+```
 sudo service mysql stop  #or mysqld
 sudo killall -9 mysql
 sudo killall -9 mysqld
@@ -37,12 +38,12 @@ sudo apt-get purge mysql-server-core-5.7
 sudo apt-get purge mysql-client-core-5.7
 sudo rm -rf /var/log/mysql
 sudo rm -rf /etc/mysql
-
+```
 (and + )
-
+```
 rm -rf /etc/apparmor.d/abstractions/mysql /etc/apparmor.d/cache/usr.sbin.mysqld /etc/mysql /var/lib/mysql /var/log/mysql* /var/log/upstart/mysql.log* /var/run/mysqld ~/.mysql_history
 updatedb
-
+```
 
 
 https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html  
