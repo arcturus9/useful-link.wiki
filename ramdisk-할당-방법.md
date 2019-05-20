@@ -32,6 +32,19 @@ $ sudo umount /media/RamDisk
 
 $ sudo gedit /etc/fstab
 
+/etc/fstab 파일을 편집기로 여신후에 아래의 내용을 추가해 주시면됩니다.("는 제외)
+
+"tmpfs /media/RamDisk tmpfs size=7168M,nr_inodes=10k,mode=1777 0 0"
+
+여기서 마운트될 경로와 사이즈는 각자 알맞게 설정 하시면 됩니다.
+
+
+
+5. 램디스크 생성 확인하기 - 터미널 실행(Ctrl + Alt + T)
+
+$ df -h
+
 
 
 출처: https://metdol.tistory.com/entry/우분투에서-램디스크-생성하기 [MatDol]
+
