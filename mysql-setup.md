@@ -1,3 +1,6 @@
+< Install Mysql >  
+
+
 * A Quick Guide to Using the MySQL APT Repository  
 https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/  
 
@@ -15,4 +18,9 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 
 * 2.2 Installing MySQL on Unix/Linux Using Generic Binaries  
 https://dev.mysql.com/doc/refman/5.7/en/binary-installation.html  
+
+
+< Uninstall Mysql >  
+
+https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html  
 
