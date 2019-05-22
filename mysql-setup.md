@@ -58,3 +58,8 @@ rm -rf /etc/mysql
 
 https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html  
 
+< Mysql 기본 명령어 >
+
+http://kwon37xi.egloos.com/1634694  
+
+
