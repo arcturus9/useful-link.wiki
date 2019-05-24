@@ -1,3 +1,40 @@
+```
+
+ USB 설치 미디어 만들기	https://access.redhat.com/documentation/ko-kr/red_hat_enterprise_linux/7/html/installation_guide/sect-making-usb-media
+( ==> Fedora LiveUSB Creator로 설치 미디어 만들기 전에 rufus로 포맷한번했음)	
+1) Win32DiskImager+ 특정USB1, USB2 => 검은화면 진입	
+2) rufus로 포맷후 Fedora LiveUSB Creator + 특정USB1, USB2 => 정상적 부팅 진입	
+	
+(부팅 검은화면 문제)	https://linuxmint-installation-guide.readthedocs.io/ko/latest/boot_options.html
+	
+	
+다운로드 -> 이미지 만들기 (Win32DiskImager + 특정 USB로 하니 안되었음)	https://suwoni-codelab.com/linux/2017/05/22/Linux-CentOS-InstallUSB/
+설치과정	https://suwoni-codelab.com/linux/2017/05/22/Linux-CentOS-Install/
+(보안 조치 등)	https://suwoni-codelab.com/linux/2017/05/22/Linux-CentOS-Security/
+대용량 하드 인식	https://suwoni-codelab.com/linux/2017/05/22/Linux-CentOS-hdd/
+	
+	
+전체 과정설명 깔금	https://m.blog.naver.com/PostView.nhn?blogId=zezegg123&logNo=220908814987&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+파티션 설명 자세함	https://server-talk.tistory.com/12
+IP설정 등 자세함	https://dev18.tistory.com/1
+(추가로 비슷한 내용들)	http://kplayground.blogspot.com/2017/06/centos-6x-centos-6x-installation.html
+설치 도중 에러 수정!	https://algo79.tistory.com/entry/Unable-to-read-package-metadata-This-may-be-due-to-a-missing-repodata-directory-Please-ensure-that-your-install-tree-has-been-correctly-generatedㅁ
+	
+CentOS 6.x	https://itgameworld.tistory.com/14?category=198480
+파일질라 설치	https://itgameworld.tistory.com/16?category=198480
+JDK 설치	https://itgameworld.tistory.com/85?category=198480
+Eclipse 설치	https://itgameworld.tistory.com/86
+ => 코드 컴파일 동작 확인!	
+Mysql 설치	https://dev.mysql.com/doc/mysql-repo-excerpt/5.6/en/linux-installation-yum-repo.html
+	https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
+CentOS 6.x에 Docker 설치하기	http://www.coolio.so/centos-6-x%EC%97%90-docker-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/
+(도커설치시 Centos 6과 7의 차이 p89,90)	https://www.slideshare.net/pyrasis/docker-fordummies-44424016
+ => 도커이미지 복사 후 동작확인	
+
+```
+
+
+
 
 
 * 네트워크/인터넷 없이 Yum 사용하기  
