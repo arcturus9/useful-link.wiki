@@ -33,7 +33,15 @@ CentOS 6.x에 Docker 설치하기	http://www.coolio.so/centos-6-x%EC%97%90-docke
 
 ```
 
+```
+< Filezilla Install >  
+http://shahzadlinux.blogspot.com/2017/06/how-to-install-filezilla-in-centos-67.html  
+#wget http://download.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm  
+#rpm -ivh epel-release-6-8.noarch.rpm
 
+After enabling EPEL repo install FileZilla using yum.
+# yum install filezilla
+```
 
 
 
