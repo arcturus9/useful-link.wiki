@@ -41,8 +41,16 @@ http://shahzadlinux.blogspot.com/2017/06/how-to-install-filezilla-in-centos-67.h
 
 After enabling EPEL repo install FileZilla using yum.
 # yum install filezilla
-```
 
+< Mysql Install >  
+https://centos.pkgs.org/6/centos-i386/mysql-5.1.73-8.el6_8.i686.rpm.html
+sudo yum localinstall mysql-5.1.73-8.el6_8.i686.rpm
+sudo yum install mysql
+
+< mysql.h install >
+sudo yum install mysql-devel 
+
+```
 
 
 * 네트워크/인터넷 없이 Yum 사용하기  
