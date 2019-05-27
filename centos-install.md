@@ -64,3 +64,6 @@ https://davidwzhang.com/2018/11/17/install-docker-offline-on-centos7/
 
 * 인터넷 연결 안되는 서버에 MySQL 설치하기  
 http://pseg.or.kr/pseg/infouse/9697  
+
+* 하드디스크 마운트  
+https://m.blog.naver.com/PostView.nhn?blogId=noorol&logNo=221042141073&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
