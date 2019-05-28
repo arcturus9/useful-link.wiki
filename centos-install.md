@@ -71,3 +71,12 @@ https://m.blog.naver.com/PostView.nhn?blogId=noorol&logNo=221042141073&proxyRefe
 
 * Docker Install  
 http://nareshv.blogspot.com/2013/08/installing-dockerio-on-centos-64-64-bit.html  
+
+* 메인보드쪽 LAN card Driver 설치
+https://blog.exxactcorp.com/how-to-installconfigure-intel-i219-network-adapter-in-centos-6/   
+https://downloadcenter.intel.com/download/15817/Intel-Network-Adapter-Driver-for-PCIe-Intel-Gigabit-Ethernet-Network-Connections-Under-Linux-?product=71307  
+
+* LAN card 두개 설정 위해서 /etc/sysconfig/iptables 파일에 아래 내용 추가해야함  
+```
+- A INPUT -m pkttype --pkt-type multicast -i ACCEPT
+```
