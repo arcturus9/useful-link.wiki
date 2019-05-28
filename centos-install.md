@@ -78,5 +78,5 @@ https://downloadcenter.intel.com/download/15817/Intel-Network-Adapter-Driver-for
 
 * LAN card 두개 설정 위해서 /etc/sysconfig/iptables 파일에 아래 내용 추가해야함  
 ```
-- A INPUT -m pkttype --pkt-type multicast -i ACCEPT
+- A INPUT -m pkttype --pkt-type multicast -j ACCEPT
 ```
