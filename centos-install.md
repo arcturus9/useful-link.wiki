@@ -80,3 +80,8 @@ https://downloadcenter.intel.com/download/15817/Intel-Network-Adapter-Driver-for
 ```
 - A INPUT -m pkttype --pkt-type multicast -j ACCEPT
 ```
+
+* Code Compare  
+: meld > kdiff3 (diffuse? )  
+https://github.com/kimduho/linux/wiki/CentOS-7-Difference-Merge-Tools  
+https://fedoramagazine.org/compare-files-with-these-graphical-diff-tools-in-fedora/  
