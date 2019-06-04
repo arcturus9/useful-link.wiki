@@ -99,3 +99,7 @@ vim /etc/grub.conf
 reboot
 ```
 ===> 그러나 커널 업데이트 하면 검은화면됨 ㅠㅠ  
+
+
+* Pycharm Install  
+https://tutorialforlinux.com/2019/04/06/step-by-step-how-to-install-pycharm-on-centos-6-easy-guide/3/   
