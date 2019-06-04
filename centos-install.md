@@ -85,3 +85,17 @@ https://downloadcenter.intel.com/download/15817/Intel-Network-Adapter-Driver-for
 : meld > kdiff3 (diffuse? )  
 https://github.com/kimduho/linux/wiki/CentOS-7-Difference-Merge-Tools  
 https://fedoramagazine.org/compare-files-with-these-graphical-diff-tools-in-fedora/  
+
+
+* 커널 업데이트  
+https://blog.csdn.net/lsgqjh/article/details/71055850  
+http://elrepo.org/tiki/tiki-index.php
+```
+rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+rpm -Uvh http://www.elrepo.org/elrepo-release-6-8.el6.elrepo.noarch.rpm
+yum --enablerepo=elrepo-kernel install kernel-lt -y
+vim /etc/grub.conf
+ -----> "default=0" 으로
+reboot
+```
+===> 그러나 커널 업데이트 하면 검은화면됨 ㅠㅠ  
