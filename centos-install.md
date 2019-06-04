@@ -103,3 +103,11 @@ reboot
 
 * Pycharm Install  
 https://tutorialforlinux.com/2019/04/06/step-by-step-how-to-install-pycharm-on-centos-6-easy-guide/3/   
+< error >  
+```
+(base) [bonos@centos9 pycharm-community]$ sudo /opt/pycharm-community/bin/pycharm.sh /usr/local/bin/pycharm
+[sudo] password for bonos: 
+Exception in thread "main" java.lang.UnsupportedClassVersionError: com/intellij/idea/Main : Unsupported major.minor version 52.0
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:808)
+```
