@@ -12,6 +12,9 @@ docker run ubuntu:16.04
 docker run -d -p 8888:8888 -p 6006:6006 teamlab/pydata-tensorflow:0.1
 
 
+[도커 시작시 방법]
+docker -d   [실행된다]
+docker images   [다른 창에서 확인해보면 실행됨을 알수 있음]
 
 
 ```
