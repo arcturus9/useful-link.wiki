@@ -1,0 +1,3 @@
+* energy in NLP  
+
+https://drive.google.com/file/d/1v3TxkqPuzvRfiV_RVyRTTFbHl1pZq7Ab/view?mkt_tok=eyJpIjoiWVRjd05ERmtNekppWXpFNCIsInQiOiJ4eGRWU0NpajU2VzIzSkVhYXJTQjhTSCsxYTk1dzd4M0JXR2RZWFgrUFFPSldhZkNMbUtrYVFacXlZMkhMaXJNRjdlRHR6QzF6SXFvRTVNekxpV0VcL2g1Z1pQTmRmZFk4dzJVMHBYNSs0bE5zTXA1d3BTV1wvTG41REc5UWdManZOIn0%3D  
