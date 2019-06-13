@@ -62,4 +62,34 @@ https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.htm
 
 http://kwon37xi.egloos.com/1634694  
 
+* 설명 매우 좋음  
+https://mrrootable.tistory.com/29  
+[예제 내용]  
+```
+$service mysql start
+$mysql
 
+$mysql -u root -p
+$mysql -u root -p 192.168.0.3
+
+mysql>show databases;
+mysql>use mysql;
+mysql>create table members(
+ -> memberid char(4) primary key,
+ -> password varchar(10) not null,
+ -> membername varchar(20) not null,
+ -> phone_number varchar(11));
+
+mysql>show tables;
+mysql>describe members;
+mysql>insert into members(memberid, password, membername) values('mrrootable', '1234', 'Mr.Rootable');
+
+mysql>select memberid, membername, password from members;
+
+$mysqldump --tab=/tmp --user root -p mysql members;
+$ls  
+ --> ~~~~~~ members.sql
+ --> ~~~~~~ members.txt
+mysql>cat members.txt
+mrro  1234  Mr.Rootable   \N
+```
