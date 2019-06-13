@@ -13,8 +13,6 @@ http://ubuntuhandbook.org/index.php/2016/01/how-to-install-the-latest-eclipse-in
  Run -> Run Configuration -> C/C++ Application [double click] -> {C/C++ Application}: {Browse} [Click] -> {proj folder}+{Debug folder}+{proj_name.o file}[Select] -> OK, Apply
 
 
-
-
 ### * When Eclipse indexing not working  
 https://stackoverflow.com/questions/11357009/eclipse-indexing-not-working/29005870  
 To add paths containing code to parse, follow these steps :
@@ -31,3 +29,4 @@ To re-parse the code follow these steps :
 
 
 
+### * Mysql Library
