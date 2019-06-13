@@ -93,3 +93,11 @@ $ls
 mysql>cat members.txt
 mrro  1234  Mr.Rootable   \N
 ```
+
+
+< Heidisql 설치(GUI) >  
+1. wine설치
+https://hunit.tistory.com/253  
+2. heidisql 설치  
+https://threenation9.tistory.com/32  
+
