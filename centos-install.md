@@ -125,3 +125,6 @@ https://pat.im/878
 * 하드디스크 마운트  
 https://idchowto.com/?p=1806  
 https://blog.hqcodeshop.fi/archives/273-GNU-Parted-Solving-the-dreaded-The-resulting-partition-is-not-properly-aligned-for-best-performance.html  
+
+* 하드디스크 재부팅시 자동마운트  
+https://m.blog.naver.com/watney0813/221017927194  
