@@ -114,5 +114,6 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: com/intellij/
 
 
 * FTP 서버 프로그램 설치   
+https://m.blog.naver.com/PostView.nhn?blogId=wideeyed&logNo=221298236279&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
 https://goddaehee.tistory.com/73  
 https://secretpoten.tistory.com/149  
