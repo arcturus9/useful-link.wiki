@@ -121,3 +121,7 @@ https://secretpoten.tistory.com/149
 
 * 7zip 설치 및 사용법  
 https://pat.im/878  
+
+* 하드디스크 마운트  
+https://idchowto.com/?p=1806  
+https://blog.hqcodeshop.fi/archives/273-GNU-Parted-Solving-the-dreaded-The-resulting-partition-is-not-properly-aligned-for-best-performance.html  
