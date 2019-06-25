@@ -128,3 +128,9 @@ https://blog.hqcodeshop.fi/archives/273-GNU-Parted-Solving-the-dreaded-The-resul
 
 * 하드디스크 재부팅시 자동마운트  
 https://m.blog.naver.com/watney0813/221017927194  
+
+* Anaconda가상 환경에서 mysql과 django 연동   
+https://niceman.tistory.com/85  (가상환경설치)  
+http://modoleesi.blogspot.com/2018/01/anaconda-django-mysql.html  (django설치)  
+
+
