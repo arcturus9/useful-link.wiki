@@ -132,7 +132,7 @@ https://m.blog.naver.com/watney0813/221017927194
 * Anaconda가상 환경에서 mysql과 django 연동   
 https://niceman.tistory.com/85  (가상환경설치)  
 http://modoleesi.blogspot.com/2018/01/anaconda-django-mysql.html  (django설치)  
- --> python=3.7 , 3.6에서 에러나서 결국 python=2.7에서 설치 해서 성공 (위에 두개는 참고만 학.  결국 아래꺼 따라함)  
+ --> python=3.7 , 3.6에서 에러나서 결국 python=2.7에서 설치 해서 성공 (위에 두개는 참고만 하기.  결국 아래꺼 따라함)  
 http://exabig.com/blog/2016/12/10/setup-django-with-mysql-on-centos-7/   ==> 결국 요기 순서 따라서 했음  
 $ conda create -n django27 python=2.7 (파이선 2.7로 가상환경 만들기)  
 $ conda activate django27 (가상환경 실행)  
