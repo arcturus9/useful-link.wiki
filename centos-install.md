@@ -139,3 +139,12 @@ $ conda activate django27 (가상환경 실행)
 (django27)$ pip install mysqlclient  
 (django27)$ pip install django  
 (django27)$ django-admin startproject mysite  (초기 설정 파일 생성 + setup.py 파일 세팅해줌)  
+
+* Django와 mysql연동을 위한 초기 설정  
+http://jeonghwan-kim.github.io/%EA%B8%B0%EC%A1%B4-mysql%EC%97%90-%EC%9E%A5%EA%B3%A0-%EC%96%B4%EB%93%9C%EB%AF%BC-%EB%B6%99%EC%9D%B4%EA%B8%B0/  
+$ python manage.py createsuperuser   (유저설정)  
+$ python manange.py runserver  
+$ python manage.py inspectdb > ./hell0_app/models.py  (mysql DB내용 table을 models.py 파일에 불러오기)  
+$ python manage.py makemigrations hello_app   
+$ python manage.py runserver   ( --> DB내용 업데이트 되어있음   )   
+
