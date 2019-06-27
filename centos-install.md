@@ -145,6 +145,7 @@ http://jeonghwan-kim.github.io/%EA%B8%B0%EC%A1%B4-mysql%EC%97%90-%EC%9E%A5%EA%B3
 $ python manage.py createsuperuser   (유저설정)  
 $ python manange.py runserver  
 $ python manage.py inspectdb > ./hell0_app/models.py  (mysql DB내용 table을 models.py 파일에 불러오기)  
-$ python manage.py makemigrations hello_app   
+$ python manage.py makemigrations hello_app   (.pyc 파일을 지우면 migrate 잘됨)  
+$ python manage.py migrate hello_app
 $ python manage.py runserver   ( --> DB내용 업데이트 되어있음   )   
 
