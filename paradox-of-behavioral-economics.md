@@ -1,7 +1,7 @@
 * 한국행동경제학연구소 자료  
 https://kberi.wordpress.com/2019/02/20/about-behavioral-economics/  
 
-* Ellsberg paradox 
+* Ellsberg paradox   
 https://en.wikipedia.org/wiki/Ellsberg_paradox
 
 * zeckhauser roulette paradox 
