@@ -18,3 +18,10 @@ http://platum.kr/archives/53940
 
 * AI 스타트업 '에이아이트릭스',NIPS에 논문 7편 발표  
 http://www.irobotnews.com/news/articleView.html?idxno=15141  
+
+* 네오사피엔스 잘되고 있음(음성 캐릭터 콘텐츠 서비스)  
+https://platum.kr/archives/124493  
+
+* [영상] 2019 한국 스타트업 생태계 최신 트랜드 20분 정리 / 임정욱 
+스타트업얼라이언스 센터장  
+https://platum.kr/archives/123578  
