@@ -1,4 +1,10 @@
 
+* The Best Format to Save Pandas Data  
+https://towardsdatascience.com/the-best-format-to-save-pandas-data-414dca023e0d?gi=a1cd17303168  
+
+* 50 times faster data loading for Pandas: no problem  
+https://blog.esciencecenter.nl/irregular-data-in-pandas-using-c-88ce311cb9ef  
+
 * PyTables User’s Guide » Introduction  
 https://www.pytables.org/usersguide/introduction.html  
 
