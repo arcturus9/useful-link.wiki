@@ -7,6 +7,7 @@ https://en.wikipedia.org/wiki/Expected_utility_hypothesis
 https://en.wikipedia.org/wiki/Utility  
 
 * Risk Aversion and Expected‐utility Theory: A Calibration Theorem (Matthew Rabin)    
+http://www.dklevine.com/archive/refs47667.pdf  
 https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-0262.00158  
 
 * optimal lifetime utility when time preference depends on survival    
