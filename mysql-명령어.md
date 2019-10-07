@@ -40,6 +40,18 @@ mrro  1234  Mr.Rootable   \N
 < mysqldump - DB및 테이블 저장/가져오기 >  
 https://bozeury.tistory.com/entry/mysql-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-sql-%ED%8C%8C%EC%9D%BC-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0   
 
+```
+(1) DB/Table 저장 (mysqldump 명령어 사용!)
+$mysqldump -uroot -p DB_NAME > DB_FILE_NAME.sql
+$mysqldump -uroot -p DB_NAME TABLE_NAME > TABLE_FILE_NAME.sql
+
+(2) DB/Table 가져오기 (mysql 명령어 사용!  --> Not mysqldump!) 
+$mysql -uroot -p DB_NAME < DB_FILE_NAME.sql
+$mysql -uroot -p DB_NAME < TABLE_FILE_NAME.sql   ( Table 이름은 안붙이고 DB이름만! )
+
+```
+
+
 < create 등 mysql 좋은 예제 >  
 https://futurists.tistory.com/11  
 
