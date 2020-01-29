@@ -1,0 +1,17 @@
+< Best >
+https://github.com/arcturus9/Stock_Analysis_For_Quant  
+!!! 다양한 개념들 python, R, excel 등으로 구현 잘되어 있음!
+
+
+< Great >
+https://github.com/kylejusticemagnuson/pyti/tree/master/pyti  
+종류 50개! pyti라는 라이브러리로 error확인  
+
+< Good >  
+
+https://github.com/voice32/stock_market_indicators  
+tech indi 계산식에 대한 source link 정보도 있음! 무난하게 20~30개 정도  
+
+https://github.com/Crypto-toolbox/pandas-technical-indicators  
+2018년 업데이트. 무난하게 20~30개 정도 있음  
+
