@@ -15,7 +15,8 @@ https://github.com/munrocket/ta-math
 지표 창시자 이름 정리되어있음. but .ts 코드(javascript)로 구현되어있음  
 https://github.com/dysonance/Indicators.jl  
 지표 리스트 50여개 분류 잘되어있음! but julia로 구현됨  
-
+https://github.com/freqtrade/technical/blob/master/technical/indicators.py  
+pyti 라이브러리 써서 30~40여개 깔금하게 출처 표시해서 구현되어있음  
 
 < Good >    
 https://github.com/arkochhar/Technical-Indicators  
