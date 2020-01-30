@@ -29,3 +29,7 @@ https://github.com/Crypto-toolbox/pandas-technical-indicators
 
 https://github.com/learn-crypto-trading/learn-crypto-trading.github.io  
 차트 패턴 정리 잘되어 있음!  
+
+https://github.com/alextanhongpin/technical-indicators  
+data폴더에 rsi같은 지표 검증용 excel 파일 정리 되어있음  
+
