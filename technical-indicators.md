@@ -27,4 +27,5 @@ tech indi 계산식에 대한 source link 정보도 있음! 무난하게 20~30�
 https://github.com/Crypto-toolbox/pandas-technical-indicators  
 2018년 업데이트. 무난하게 20~30개 정도 있음  
 
-
+https://github.com/learn-crypto-trading/learn-crypto-trading.github.io  
+차트 패턴 정리 잘되어 있음!  
