@@ -1,8 +1,8 @@
 < Best >  
 https://github.com/quantopian/zipline  
-Quantopian의 방대한 자료 있음
+Quantopian의 방대한 자료 있음  
 https://github.com/arcturus9/Stock_Analysis_For_Quant  
-!!! 다양한 개념들 python, R, excel 등으로 구현 잘되어 있음!
+!!! 다양한 개념들 python, R, excel 등으로 구현 잘되어 있음!  
 https://github.com/bukosabino/ta  
 !!  indicator 분류가 잘되어있음. class형태로 구현되어있음.  
 
