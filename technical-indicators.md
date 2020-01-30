@@ -6,10 +6,12 @@ https://github.com/bukosabino/ta
 
 < Great >  
 https://github.com/kylejusticemagnuson/pyti/tree/master/pyti  
-종류 50개! pyti라는 라이브러리로 error확인  
+지표 50개! pyti라는 라이브러리로 error확인  
+https://github.com/Cloud9Trader/TechnicalIndicators  
+지표 50개! but jason으로 구현되어있음  
+
 
 < Good >    
-
 https://github.com/arkochhar/Technical-Indicators  
 10개 밖에 없지만, 특이한 지표들 몇개 있음  
 
