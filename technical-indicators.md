@@ -21,16 +21,12 @@ pyti 라이브러리 써서 30~40여개 깔금하게 출처 표시해서 구현�
 < Good >    
 https://github.com/arkochhar/Technical-Indicators  
 10개 밖에 없지만, 특이한 지표들 몇개 있음  
-
 https://github.com/voice32/stock_market_indicators  
 tech indi 계산식에 대한 source link 정보도 있음! 무난하게 20~30개 정도  
-
 https://github.com/Crypto-toolbox/pandas-technical-indicators  
 2018년 업데이트. 무난하게 20~30개 정도 있음  
-
 https://github.com/learn-crypto-trading/learn-crypto-trading.github.io  
 차트 패턴 정리 잘되어 있음!  
-
 https://github.com/alextanhongpin/technical-indicators  
 data폴더에 rsi같은 지표 검증용 excel 파일 정리 되어있음  
 
