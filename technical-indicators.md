@@ -9,6 +9,10 @@ https://github.com/kylejusticemagnuson/pyti/tree/master/pyti
 지표 50개! pyti라는 라이브러리로 error확인  
 https://github.com/Cloud9Trader/TechnicalIndicators  
 지표 50개! but jason으로 구현되어있음  
+https://github.com/munrocket/ta-math  
+지표 창시자 이름 정리되어있음. but .ts 코드(javascript)로 구현되어있음  
+https://github.com/dysonance/Indicators.jl  
+지표 리스트 50여개 분류 잘되어있음! but julia로 구현됨  
 
 
 < Good >    
