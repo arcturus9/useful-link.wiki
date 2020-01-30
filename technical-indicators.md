@@ -1,6 +1,6 @@
 < Best >  
 https://github.com/quantopian/zipline  
-Quantopian의 방대한 자료 있음  
+Quantopian의 방대한 자료 있음 (quantopian은 주로 if문으로 구성된 logic action기반으로 보임)   
 https://github.com/arcturus9/Stock_Analysis_For_Quant  
 !!! 다양한 개념들 python, R, excel 등으로 구현 잘되어 있음!  
 https://github.com/bukosabino/ta  
