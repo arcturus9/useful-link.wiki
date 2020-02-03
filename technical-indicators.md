@@ -7,6 +7,8 @@ https://github.com/bukosabino/ta
 !!  indicator 분류가 잘되어있음. class형태로 구현되어있음.  
 https://github.com/JoinQuant/jqdatasdk/tree/master/jqdatasdk  
 alpha101.py , alpha191.py 파일이 좋음!  
+http://www.tradingpedia.com/forex-trading-indicators/ehlers-mesa-adaptive-moving-average  
+technical indicator 50여개에 대한 자세한 개념 설명 있음!    
 
 < Great >  
 https://github.com/kylejusticemagnuson/pyti/tree/master/pyti  
