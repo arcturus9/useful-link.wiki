@@ -5,6 +5,8 @@ https://github.com/arcturus9/Stock_Analysis_For_Quant
 !!! 다양한 개념들 python, R, excel 등으로 구현 잘되어 있음!  
 https://github.com/bukosabino/ta  
 !!  indicator 분류가 잘되어있음. class형태로 구현되어있음.  
+https://github.com/JoinQuant/jqdatasdk/tree/master/jqdatasdk  
+alpha101.py , alpha191.py 파일이 좋음!  
 
 < Great >  
 https://github.com/kylejusticemagnuson/pyti/tree/master/pyti  
