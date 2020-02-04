@@ -11,5 +11,11 @@ https://d2.naver.com/helloworld/227936
 * postgresql 접속하기  
 http://freeprog.tistory.com/100  
 
+<< Ubuntu 16.04 에서 >>  
+
+* Ubuntu16.04에서 설치 후 로그인 명령어  
+http://www.indjango.com/ubuntu-install-postgresql-and-pgadmin/  
+$psql -U postgres -h localhost   
+
 * pgAdmin 3 설치  
 http://queirozf.com/entries/installing-postgresql-and-pgadmin-on-ubuntu  
