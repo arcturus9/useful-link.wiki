@@ -11,3 +11,5 @@ https://d2.naver.com/helloworld/227936
 * postgresql 접속하기  
 http://freeprog.tistory.com/100  
 
+* pgAdmin 3 설치  
+http://queirozf.com/entries/installing-postgresql-and-pgadmin-on-ubuntu  
