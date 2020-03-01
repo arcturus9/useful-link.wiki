@@ -17,3 +17,4 @@
 #### 원격접속
 - https://spring.ghost.io/ubuntu-weongyeog-deseukeutob/
 - https://bluexmas.tistory.com/890
+- https://t2t2tt.tistory.com/39
