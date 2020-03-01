@@ -14,3 +14,6 @@
 #### ip셋업
 - https://www.lesstif.com/pages/viewpage.action?pageId=61899302 
 
+#### 원격접속
+- https://spring.ghost.io/ubuntu-weongyeog-deseukeutob/
+- https://bluexmas.tistory.com/890
