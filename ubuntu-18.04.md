@@ -15,6 +15,7 @@
 - https://www.lesstif.com/pages/viewpage.action?pageId=61899302 
 
 #### 원격접속
+- https://jimnong.tistory.com/757
 - https://spring.ghost.io/ubuntu-weongyeog-deseukeutob/
 - https://bluexmas.tistory.com/890
 - https://t2t2tt.tistory.com/39
