@@ -19,3 +19,6 @@ $psql -U postgres -h localhost
 
 * pgAdmin 3 설치  
 http://queirozf.com/entries/installing-postgresql-and-pgadmin-on-ubuntu  
+
+* postgre 외부접속 허용 방법  
+https://www.smoh.kr/102  
