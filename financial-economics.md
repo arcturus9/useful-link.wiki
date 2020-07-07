@@ -11,12 +11,33 @@ Describe, apply, compare and criticize the efficient markets hypothesis and beha
 Identify and describe the risks of managing portfolios of fixed income securities.
 Describe and explain the causes of financial instability and financial crises.
 
+* [UIUC]  ECON 460: Financial Economics  괜찮은편   
+Econ UG: Course Information  
+Information about our ILLINOIS Department of Economics Undergraduate Courses, including descriptions,  
+https://blogs.illinois.edu/view/6869/482031  
+https://files.webservices.illinois.edu/6443/econ490_financial_economics_sp17_gao.pdf  
 
-* Intro to Financial Economics    
+
+* [Boston College] ECON 337901 - Financial Economics Peter Ireland  괜찮은편   
+Boston College, Department of Economics Spring 2020  
+http://irelandp.com/econ3379/syllabus.pdf  
+
+
+* [Stanford] Intro to Financial Economics     : 내용빈약  
 https://summer.stanford.edu/courses/econ-140-intro-financial-economics  
 https://stanford.app.box.com/s/sr9s8nbujga3mdhcfgytvg2tvtx4nam2   
 
 
+
+( 대학원 과정 )   
+
 * Financial Economics(GRADUATE PROGRAM (& ADVANCED CERTIFICATE) STATUS)    
 https://courses.ceu.edu/courses/2019-2020/financial-economics  
 
+* Syllabus for ECO2503:
+Financial Economics for MFE Students
+Asset Pricing and Portfolio Theory
+https://www.economics.utoronto.ca/index.php/index/teaching/downloadCourseOutline/818/3146  
+
+* ECO525: Financial Economics I  
+https://scholar.princeton.edu/markus/classes/eco525-financial-economics-i  
