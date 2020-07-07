@@ -21,7 +21,8 @@ https://files.webservices.illinois.edu/6443/econ490_financial_economics_sp17_gao
 * [Boston College] ECON 337901 - Financial Economics Peter Ireland  괜찮은편   
 Boston College, Department of Economics Spring 2020  
 http://irelandp.com/econ3379/syllabus.pdf  
-
+강의자료  
+http://irelandp.com/econ3379.html  
 
 * [Stanford] Intro to Financial Economics     : 내용빈약  
 https://summer.stanford.edu/courses/econ-140-intro-financial-economics  
