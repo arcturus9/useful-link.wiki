@@ -11,6 +11,12 @@ Describe, apply, compare and criticize the efficient markets hypothesis and beha
 Identify and describe the risks of managing portfolios of fixed income securities.
 Describe and explain the causes of financial instability and financial crises.
 
+
+* Intro to Financial Economics    
+https://summer.stanford.edu/courses/econ-140-intro-financial-economics  
+https://stanford.app.box.com/s/sr9s8nbujga3mdhcfgytvg2tvtx4nam2   
+
+
 * Financial Economics(GRADUATE PROGRAM (& ADVANCED CERTIFICATE) STATUS)    
 https://courses.ceu.edu/courses/2019-2020/financial-economics  
 
