@@ -4,6 +4,9 @@ http://www.thebell.co.kr/free/content/ArticleView.asp?key=2020042412482624401038
 * 패시브 〉 액티브…"펀드매니저 믿느니 지수따라 투자"  
 https://www.mk.co.kr/news/stock/view/2018/10/645072/  
 
+* ETF 판흔드는 ‘아이디어뱅크’, 김남기 미래에셋부문장  
+http://www.thebell.co.kr/free/content/ArticleView.asp?key=202004031550261480101679&lcode=00&page=4&svccode=00  
+
 * 김용현 한화자산운용 대표 해외거점 확보 '속도'  
 https://www.fntimes.com/html/view.php?ud=20190419165506314f09e13944d_18  
 
