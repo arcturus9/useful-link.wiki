@@ -1,6 +1,6 @@
 
 
-* [Term Structure Effect in Commodities]  
+** [Term Structure Effect in Commodities]  
 = If the supply by short hedgers exceeds the demand by long hedgers (namely, hedgers are net short), the futures price today has to be a downward-biased estimate of the futures price at maturity.  (숏 헤지 수급이 우세함을 이용)  
 . term-structure strategies come with lower maximum drawdowns, higher maximum run-ups, and both lower minimum and higher maximum 12-month rolling returns than the benchmark (텀 스트럭쳐 이용시, 리스크-수익률 비율 좋음)  
 . Erb and Harvey in “The Tactical and Strategic Value of Commodity Futures” state that historically, the average annualized excess return of individual commodity futures has been approximately zero, and commodity futures returns have been mostly uncorrelated with one another. (상품선물은 다른 자산과 상관계수 낮음!)  
