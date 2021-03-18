@@ -1,4 +1,4 @@
-```
+```markdown
 
 Git global setup
 git config --global user.name "Bonsang"
