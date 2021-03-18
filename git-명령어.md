@@ -1,4 +1,4 @@
-
+```
 
 Git global setup
 git config --global user.name "Bonsang"
@@ -26,3 +26,5 @@ git remote rename origin old-origin
 git remote add origin https://gitlab.com/arcturus9/test03.git
 git push -u origin --all
 git push -u origin --tags
+
+```
