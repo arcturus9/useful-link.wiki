@@ -1,3 +1,9 @@
+* 권한설정
+https://m.blog.naver.com/hanccii/221701395102
+
+
+
+
 * 3. 주식 데이터를 PostgreSQL에 저장하기 (대신Creon)
 http://excelsior-cjh.tistory.com/106?category=975542  
 http://money2.creontrade.com/e5/mboard/ptype_basic/plusPDS/DW_Basic_List.aspx?boardseq=299&m=9505&p=8833&v=8639  
