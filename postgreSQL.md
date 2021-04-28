@@ -1,6 +1,9 @@
 * user생성/ db생성 / schema생성 예제
 https://kimdubi.github.io/postgresql/pg_schema/
 
+* Grant 예제
+http://blog.secretmuse.net/?p=12
+
 * 권한설정
 https://m.blog.naver.com/hanccii/221701395102
 
