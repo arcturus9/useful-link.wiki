@@ -9,6 +9,11 @@ https://kimdubi.github.io/postgresql/pg_schema/
 https://rfriend.tistory.com/432   
 
 
+* (1) df_to_sql()  --  Python DataFrame을 Sqlalchemy engine을 이용해 DB Table에 직접 쓰기 : df.to_sql()   
+https://rfriend.tistory.com/462
+
+* (2) 한줄씩 가능하도록  --  Python DataFrame을 Postgresql, Greenplum DB에 Copy 해서 넣는 방법  
+https://rfriend.tistory.com/457?category=759528  
 
 
 * python코드에서 DB에서 데이터 load하고, 수정해서 다시 upload
