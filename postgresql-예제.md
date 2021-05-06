@@ -18,3 +18,12 @@ https://rfriend.tistory.com/457?category=759528
 
 * python코드에서 DB에서 데이터 load하고, 수정해서 다시 upload
 
+
+
+* [Greenplum & PostgreSQL DB] 동일 간격 범위별로 관측치 개수를 세고(width_bucket), Python으로 막대그래프 시각화하기(bar plot)  
+https://rfriend.tistory.com/434?category=759528  
+
+
+
+
+
