@@ -23,7 +23,8 @@ https://rfriend.tistory.com/457?category=759528
 * [Greenplum & PostgreSQL DB] 동일 간격 범위별로 관측치 개수를 세고(width_bucket), Python으로 막대그래프 시각화하기(bar plot)  
 https://rfriend.tistory.com/434?category=759528  
 
-
+* [psycopg2] postgresql과 python연동  
+https://suspected.tistory.com/133    
 
 
 
