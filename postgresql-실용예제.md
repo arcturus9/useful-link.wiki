@@ -1,5 +1,6 @@
 * PostgreSQL, SELECT 구문 총정리  
 https://modesty101.tistory.com/274   
+'''
 --CREATE TABLE Address
 --(name       VARCHAR(32) NOT NULL,
  --phone_nbr  VARCHAR(32) ,
@@ -56,3 +57,4 @@ https://modesty101.tistory.com/274
 --select * from address intersect select * from address2;
 
 select * from address except select * from address2;
+'''
