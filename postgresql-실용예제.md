@@ -62,3 +62,27 @@ select * from address intersect select * from address2;
 
 select * from address except select * from address2;
 ```
+
+
+* postgresql 구문 정리  
+```
+# Selcet : 컬럼 선택
+# FROM : 테이블명
+# AS : 컬럼명 바뀌주기
+# " " : AS의 컬럼명에 빈칸(space)이 들어가면, " " 붙이면 됨
+# ORDER BY : sorting순서
+# ORDER BY sort_expresssion [ASC | DESC] [NULLS FIRST | NULLS LAST]
+# DISTINCT : column조합에 대하여 1개 item만 골라서 나타내기
+# DISTINCT ON : 여러 column중에서 특정 column만 1개씩 고르고 싶을때
+# WHERE : 조건문 (if같은 역할)
+# WHERE ~ IN (A, B, C) : A, B, C가 포함된 경우
+# WHERE ~ LIKE 'Abc%' : Abc 문자열 포함된 경우
+# WHERE LENGTH (first_name) BETWEEN 3 AND 5 : 길이가 3~5 사이일 때
+# WHERE last_name <> 'John' : not equal
+# LIMIT : cut해서 제한되게 보여주는 경우 / ORDER BY로 sorting해서 활용
+# FETCH : LIMIT하고 똑같은데, 다른 DB에서 활용하는 standard 문법임
+# OR, NOT IN : operator로 쓰임
+# BETWEEN ~ AND ~ : operator로 쓰임
+# WHERE	first_name LIKE '_her%' : 확인
+# INNER JOIN basket_b ON fruit_a = fruit_b;  : Join확인
+```
