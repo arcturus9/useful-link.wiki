@@ -1,3 +1,7 @@
+* pgadmin4 installl in Ubuntu  
+https://cowhacker.tistory.com/97  
+
+
 * Postgresql tutorial  
 https://www.postgresqltutorial.com/  
 
