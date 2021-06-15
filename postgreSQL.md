@@ -1,3 +1,7 @@
+* SQL문 줄바꿈 정렬 해주는 싸이트  
+https://www.dpriver.com/pp/sqlformat.htm  
+
+
 * ERD 툴 (ERD cloud, Aquery Tool)  
 https://www.erdcloud.com/  
 https://aquerytool.com/  
