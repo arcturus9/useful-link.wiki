@@ -11,5 +11,11 @@ https://www.hankyung.com/economy/article/2021060199221
 http://jmagazine.joins.com/forbes/view/332764  
 
 
+* crypto hedge fund 예시  
+https://www.blueskycapitalmanagement.com/investment-approach/
+
+
+
+
  
 
