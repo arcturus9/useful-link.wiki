@@ -12,13 +12,62 @@ http://jmagazine.joins.com/forbes/view/332764
 
 * crypto hedge fund 예시  
 https://www.blueskycapitalmanagement.com/investment-approach/
-
-* 2020 Crypto Hed Fund Report  
-https://www.pwc.com/gx/en/financial-services/pdf/pwc-elwood-annual-crypto-hedge-fund-report-may-2020.pdf  
 Investment Team  
 Portfolio Management / Data Science / Quantitative Research /  Quantitative Development / Operations & Execution / Risk Management / Systems Engineering  
 Corporate Team  
 Investor Relations / Marketing & Media / Business Development / Legal & Compliance / Accounting & Administration / Human Resources  
+
+* 2020 Crypto Hed Fund Report  
+https://www.pwc.com/gx/en/financial-services/pdf/pwc-elwood-annual-crypto-hedge-fund-report-may-2020.pdf  
+Alpha Sigma Capital
+Aludra Capital
+Amber Group
+Apollo Capital
+Astronaut Capital
+Attis Capital LLC
+BitBull Capital
+BitCapital
+Block Asset Management
+BlockTower Capital
+Bloomwater Capital
+Blue Block Group
+Cambrian Asset Management
+CMCC Global
+Coincident Capital
+CryptAM Capital
+Crypto Consulting AG
+Crypto Fund AG
+Cyber Capital B.V.
+DBL Digital
+DCAP Capital
+Digico Capital Advisors
+Digital Asset Capital Management
+Digital Asset Risk Management
+Advisors (DARMA Capital)
+Galois Capital
+Hilbert Capital
+Hyperion Decimus, LLC
+Incrementum AG
+KR1 plc
+L1 Digital
+Nickel Digital
+North Block Capital
+ODIN88 Asset Management, LLC
+Off the Chain Capital
+Panxora Management Corporation
+Plutus21 Capital
+Prime Factor Capital
+Quantia Capital
+Sigil Limited
+Silver 8 Capital, LLC
+Strix Leviathan
+Systematic Alpha
+Tensoralpha
+Typhon Capital Management
+Virgil Capital
+Walden Bridge Capital
+
+
 
 * Popular Cryptocurrency Hedge Funds  
 https://www.thebalance.com/best-cryptocurrency-hedge-funds-4582184  
