@@ -10,12 +10,18 @@ https://www.hankyung.com/economy/article/2021060199221
 ‘내돈내투’로 투자사 차린 프로그래머 
 http://jmagazine.joins.com/forbes/view/332764  
 
-
 * crypto hedge fund 예시  
 https://www.blueskycapitalmanagement.com/investment-approach/
 
+* 2020 Crypto Hed Fund Report  
+https://www.pwc.com/gx/en/financial-services/pdf/pwc-elwood-annual-crypto-hedge-fund-report-may-2020.pdf  
+Investment Team  
+Portfolio Management / Data Science / Quantitative Research /  Quantitative Development / Operations & Execution / Risk Management / Systems Engineering  
+Corporate Team  
+Investor Relations / Marketing & Media / Business Development / Legal & Compliance / Accounting & Administration / Human Resources  
+
+* Popular Cryptocurrency Hedge Funds  
+https://www.thebalance.com/best-cryptocurrency-hedge-funds-4582184  
 
 
-
- 
 
