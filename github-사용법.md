@@ -1,3 +1,7 @@
+.. git clone을 private repo를 위해 personal token이용
+https://tmjb.tistory.com/83  
+
+
 .. 일단 git을 시작  
 git init  
 
